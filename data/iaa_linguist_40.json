@@ -1,0 +1,286 @@
+{
+  "annotator": "linguist_coauthor",
+  "source_file": "iaa_40_anonymized.xlsx",
+  "total_rows": 40,
+  "iaa_random_n": 20,
+  "confusion_matrix_rows_author_cols_ling_012": [
+    [
+      5,
+      0,
+      0
+    ],
+    [
+      2,
+      5,
+      0
+    ],
+    [
+      0,
+      7,
+      1
+    ]
+  ],
+  "author_dist": {
+    "0": 5,
+    "1": 7,
+    "2": 8
+  },
+  "ling_dist": {
+    "0": 7,
+    "1": 12,
+    "2": 1
+  },
+  "exact_agreement_pct": 55.0,
+  "within_pm1_pct": 100.0,
+  "binary_junk_agreement_pct": 90.0,
+  "kappa_unweighted": 0.341,
+  "kappa_unweighted_ci95": [
+    0.059,
+    0.62
+  ],
+  "kappa_linear": 0.461,
+  "kappa_linear_ci95": [
+    0.211,
+    0.689
+  ],
+  "qwk": 0.605,
+  "qwk_ci95": [
+    0.381,
+    0.776
+  ],
+  "binary_junk_kappa": 0.765,
+  "binary_junk_kappa_ci95": [
+    0.412,
+    1.0
+  ],
+  "disputed_n": 20,
+  "disputed_dist": {
+    "0": 14,
+    "1": 6
+  },
+  "disputed_by_model": {
+    "B": {
+      "0": 7
+    },
+    "C": {
+      "0": 4
+    },
+    "D": {
+      "0": 3,
+      "1": 2
+    },
+    "D0_CharTFIDF_0.62": {
+      "1": 3
+    },
+    "E_mMiniLM_L12_CPU": {
+      "0": 4,
+      "1": 1
+    }
+  },
+  "disputed_rows": [
+    {
+      "lid": "L01",
+      "origin": "round2",
+      "src_id": "D030",
+      "query": "[redacted]",
+      "ling_grade": 1,
+      "models": [
+        "D0_CharTFIDF_0.62"
+      ]
+    },
+    {
+      "lid": "L03",
+      "origin": "round2",
+      "src_id": "D057",
+      "query": "[redacted]",
+      "ling_grade": 0,
+      "models": [
+        "E_mMiniLM_L12_CPU"
+      ]
+    },
+    {
+      "lid": "L04",
+      "origin": "round2",
+      "src_id": "D035",
+      "query": "[redacted]",
+      "ling_grade": 0,
+      "models": [
+        "E_mMiniLM_L12_CPU"
+      ]
+    },
+    {
+      "lid": "L05",
+      "origin": "round2",
+      "src_id": "D048",
+      "query": "[redacted]",
+      "ling_grade": 0,
+      "models": [
+        "E_mMiniLM_L12_CPU"
+      ]
+    },
+    {
+      "lid": "L06",
+      "origin": "round1",
+      "src_id": "R339",
+      "query": "[redacted]",
+      "ling_grade": 0,
+      "models": [
+        "B"
+      ]
+    },
+    {
+      "lid": "L09",
+      "origin": "round1",
+      "src_id": "R316",
+      "query": "[redacted]",
+      "ling_grade": 0,
+      "models": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "lid": "L12",
+      "origin": "round1",
+      "src_id": "R334",
+      "query": "[redacted]",
+      "ling_grade": 0,
+      "models": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "lid": "L17",
+      "origin": "round1",
+      "src_id": "R093",
+      "query": "[redacted]",
+      "ling_grade": 0,
+      "models": [
+        "C"
+      ]
+    },
+    {
+      "lid": "L18",
+      "origin": "round1",
+      "src_id": "R095",
+      "query": "[redacted]",
+      "ling_grade": 0,
+      "models": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "lid": "L20",
+      "origin": "round1",
+      "src_id": "R282",
+      "query": "[redacted]",
+      "ling_grade": 0,
+      "models": [
+        "B"
+      ]
+    },
+    {
+      "lid": "L21",
+      "origin": "round1",
+      "src_id": "R121",
+      "query": "[redacted]",
+      "ling_grade": 0,
+      "models": [
+        "B"
+      ]
+    },
+    {
+      "lid": "L22",
+      "origin": "round1",
+      "src_id": "R324",
+      "query": "[redacted]",
+      "ling_grade": 0,
+      "models": [
+        "B"
+      ]
+    },
+    {
+      "lid": "L23",
+      "origin": "round1",
+      "src_id": "R338",
+      "query": "[redacted]",
+      "ling_grade": 0,
+      "models": [
+        "B"
+      ]
+    },
+    {
+      "lid": "L24",
+      "origin": "round2",
+      "src_id": "D015",
+      "query": "[redacted]",
+      "ling_grade": 0,
+      "models": [
+        "E_mMiniLM_L12_CPU"
+      ]
+    },
+    {
+      "lid": "L26",
+      "origin": "round1",
+      "src_id": "R181",
+      "query": "[redacted]",
+      "ling_grade": 0,
+      "models": [
+        "B"
+      ]
+    },
+    {
+      "lid": "L29",
+      "origin": "round1",
+      "src_id": "R059",
+      "query": "[redacted]",
+      "ling_grade": 1,
+      "models": [
+        "D"
+      ]
+    },
+    {
+      "lid": "L32",
+      "origin": "round2",
+      "src_id": "D047",
+      "query": "[redacted]",
+      "ling_grade": 1,
+      "models": [
+        "D0_CharTFIDF_0.62"
+      ]
+    },
+    {
+      "lid": "L34",
+      "origin": "round2",
+      "src_id": "D017",
+      "query": "[redacted]",
+      "ling_grade": 1,
+      "models": [
+        "E_mMiniLM_L12_CPU"
+      ]
+    },
+    {
+      "lid": "L37",
+      "origin": "round2",
+      "src_id": "D002",
+      "query": "[redacted]",
+      "ling_grade": 1,
+      "models": [
+        "D0_CharTFIDF_0.62"
+      ]
+    },
+    {
+      "lid": "L39",
+      "origin": "round1",
+      "src_id": "R066",
+      "query": "[redacted]",
+      "ling_grade": 1,
+      "models": [
+        "D"
+      ]
+    }
+  ]
+}

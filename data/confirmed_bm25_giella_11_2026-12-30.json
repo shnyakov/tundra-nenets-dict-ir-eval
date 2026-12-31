@@ -1,0 +1,115 @@
+[
+  {
+    "id": "U01",
+    "q_idx": 110,
+    "used_in": [
+      "K=60:BM25_giella"
+    ],
+    "query": "[redacted]",
+    "grade": "1",
+    "confirmed_by": "first_author (2026-12-30)"
+  },
+  {
+    "id": "U02",
+    "q_idx": 137,
+    "used_in": [
+      "K=60:BM25_giella"
+    ],
+    "query": "[redacted]",
+    "grade": "0",
+    "confirmed_by": "first_author (2026-12-30)"
+  },
+  {
+    "id": "U03",
+    "q_idx": 1036,
+    "used_in": [
+      "n=79:BM25_lemma"
+    ],
+    "query": "[redacted]",
+    "grade": "0",
+    "confirmed_by": "first_author (2026-12-30)"
+  },
+  {
+    "id": "U04",
+    "q_idx": 1036,
+    "used_in": [
+      "n=79:BM25_giella"
+    ],
+    "query": "[redacted]",
+    "grade": "0",
+    "confirmed_by": "first_author (2026-12-30)"
+  },
+  {
+    "id": "U05",
+    "q_idx": 1042,
+    "used_in": [
+      "n=79:BM25_lemma",
+      "n=79:BM25_giella"
+    ],
+    "query": "[redacted]",
+    "grade": "1",
+    "confirmed_by": "first_author (2026-12-30)"
+  },
+  {
+    "id": "U06",
+    "q_idx": 1046,
+    "used_in": [
+      "n=79:BM25_lemma",
+      "n=79:BM25_giella"
+    ],
+    "query": "[redacted]",
+    "grade": "0",
+    "confirmed_by": "first_author (2026-12-30)"
+  },
+  {
+    "id": "U07",
+    "q_idx": 1067,
+    "used_in": [
+      "n=79:BM25_giella"
+    ],
+    "query": "[redacted]",
+    "grade": "0",
+    "confirmed_by": "first_author (2026-12-30)"
+  },
+  {
+    "id": "U08",
+    "q_idx": 1068,
+    "used_in": [
+      "n=79:BM25_lemma"
+    ],
+    "query": "[redacted]",
+    "grade": "1",
+    "confirmed_by": "first_author (2026-12-30)"
+  },
+  {
+    "id": "U09",
+    "q_idx": 1070,
+    "used_in": [
+      "n=79:BM25_lemma"
+    ],
+    "query": "[redacted]",
+    "grade": "1",
+    "confirmed_by": "first_author (2026-12-30)"
+  },
+  {
+    "id": "U10",
+    "q_idx": 1071,
+    "used_in": [
+      "n=79:BM25_lemma",
+      "n=79:BM25_giella"
+    ],
+    "query": "[redacted]",
+    "grade": "1",
+    "confirmed_by": "first_author (2026-12-30)"
+  },
+  {
+    "id": "U11",
+    "q_idx": 1073,
+    "used_in": [
+      "n=79:BM25_giella"
+    ],
+    "query": "[redacted]",
+    "grade": "0",
+    "confirmed_by": "first_author (2026-12-30)"
+  }
+]

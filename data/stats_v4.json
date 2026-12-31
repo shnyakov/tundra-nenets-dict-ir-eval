@@ -1,0 +1,1026 @@
+{
+  "negation_audit_overrides": [
+    {
+      "rid": "R071",
+      "q_idx": 84,
+      "query": "[redacted]",
+      "old": "1",
+      "new": "0"
+    },
+    {
+      "rid": "R100",
+      "q_idx": 101,
+      "query": "[redacted]",
+      "old": "1",
+      "new": "0"
+    },
+    {
+      "rid": "R253",
+      "q_idx": 214,
+      "query": "[redacted]",
+      "old": "1",
+      "new": "0"
+    },
+    {
+      "rid": "R327",
+      "q_idx": 280,
+      "query": "[redacted]",
+      "old": "1",
+      "new": "0"
+    }
+  ],
+  "r2_resolutions_count": 8,
+  "r2_resolutions": [
+    {
+      "q_idx": 153,
+      "query": "[redacted]",
+      "r1": "?",
+      "r2": "0",
+      "p": "[redacted]"
+    },
+    {
+      "q_idx": 99,
+      "query": "[redacted]",
+      "r1": "?",
+      "r2": "1",
+      "p": "[redacted]"
+    },
+    {
+      "q_idx": 286,
+      "query": "[redacted]",
+      "r1": "?",
+      "r2": "0",
+      "p": "[redacted]"
+    },
+    {
+      "q_idx": 128,
+      "query": "[redacted]",
+      "r1": "?",
+      "r2": "0",
+      "p": "[redacted]"
+    },
+    {
+      "q_idx": 73,
+      "query": "[redacted]",
+      "r1": "?",
+      "r2": "1",
+      "p": "[redacted]"
+    },
+    {
+      "q_idx": 43,
+      "query": "[redacted]",
+      "r1": "?",
+      "r2": "0",
+      "p": "[redacted]"
+    },
+    {
+      "q_idx": 91,
+      "query": "[redacted]",
+      "r1": "?",
+      "r2": "1",
+      "p": "[redacted]"
+    },
+    {
+      "q_idx": 80,
+      "query": "[redacted]",
+      "r1": "?",
+      "r2": "2",
+      "p": "[redacted]"
+    }
+  ],
+  "d2_pre_audit_summary": {
+    "answered": 146,
+    "coverage_pct": 48.7,
+    "n012": 136,
+    "qmark": 10,
+    "dist": {
+      "2": 92,
+      "1": 40,
+      "0": 4,
+      "?": 10
+    },
+    "p1_strict": 67.6,
+    "p1_strict_ci": [
+      59.4,
+      74.9
+    ],
+    "p1_lenient": 97.1,
+    "junk": 2.9,
+    "junk_ci": [
+      1.1,
+      7.3
+    ],
+    "bounds": {
+      "p1_q0": 63.0,
+      "p1_excl": 67.6,
+      "p1_q2": 69.9,
+      "junk_q0": 9.6,
+      "junk_excl": 2.9,
+      "junk_q2": 2.7
+    }
+  },
+  "summary_300_r2_wins_audited": {
+    "B_raw": {
+      "answered": 201,
+      "coverage_pct": 67.0,
+      "n012": 178,
+      "qmark": 23,
+      "dist": {
+        "2": 115,
+        "1": 45,
+        "0": 18,
+        "?": 23
+      },
+      "p1_strict": 64.6,
+      "p1_strict_ci": [
+        57.3,
+        71.3
+      ],
+      "p1_lenient": 89.9,
+      "junk": 10.1,
+      "junk_ci": [
+        6.5,
+        15.4
+      ],
+      "bounds": {
+        "p1_q0": 57.2,
+        "p1_excl": 64.6,
+        "p1_q2": 68.7,
+        "junk_q0": 20.4,
+        "junk_excl": 10.1,
+        "junk_q2": 9.0
+      }
+    },
+    "B_bi": {
+      "answered": 151,
+      "coverage_pct": 50.3,
+      "n012": 131,
+      "qmark": 20,
+      "dist": {
+        "2": 84,
+        "1": 32,
+        "0": 15,
+        "?": 20
+      },
+      "p1_strict": 64.1,
+      "p1_strict_ci": [
+        55.6,
+        71.8
+      ],
+      "p1_lenient": 88.5,
+      "junk": 11.5,
+      "junk_ci": [
+        7.1,
+        18.0
+      ],
+      "bounds": {
+        "p1_q0": 55.6,
+        "p1_excl": 64.1,
+        "p1_q2": 68.9,
+        "junk_q0": 23.2,
+        "junk_excl": 11.5,
+        "junk_q2": 9.9
+      }
+    },
+    "C0_BM25_surface": {
+      "answered": 79,
+      "coverage_pct": 26.3,
+      "n012": 78,
+      "qmark": 1,
+      "dist": {
+        "2": 56,
+        "1": 16,
+        "0": 6,
+        "?": 1
+      },
+      "p1_strict": 71.8,
+      "p1_strict_ci": [
+        61.0,
+        80.6
+      ],
+      "p1_lenient": 92.3,
+      "junk": 7.7,
+      "junk_ci": [
+        3.6,
+        15.8
+      ],
+      "bounds": {
+        "p1_q0": 70.9,
+        "p1_excl": 71.8,
+        "p1_q2": 72.2,
+        "junk_q0": 8.9,
+        "junk_excl": 7.7,
+        "junk_q2": 7.6
+      }
+    },
+    "C_BM25_lemma": {
+      "answered": 104,
+      "coverage_pct": 34.7,
+      "n012": 99,
+      "qmark": 5,
+      "dist": {
+        "2": 75,
+        "1": 19,
+        "0": 5,
+        "?": 5
+      },
+      "p1_strict": 75.8,
+      "p1_strict_ci": [
+        66.5,
+        83.1
+      ],
+      "p1_lenient": 94.9,
+      "junk": 5.1,
+      "junk_ci": [
+        2.2,
+        11.3
+      ],
+      "bounds": {
+        "p1_q0": 72.1,
+        "p1_excl": 75.8,
+        "p1_q2": 76.9,
+        "junk_q0": 9.6,
+        "junk_excl": 5.1,
+        "junk_q2": 4.8
+      }
+    },
+    "D0_CharTFIDF_0.62": {
+      "answered": 124,
+      "coverage_pct": 41.3,
+      "n012": 114,
+      "qmark": 10,
+      "dist": {
+        "2": 63,
+        "1": 37,
+        "0": 14,
+        "?": 10
+      },
+      "p1_strict": 55.3,
+      "p1_strict_ci": [
+        46.1,
+        64.1
+      ],
+      "p1_lenient": 87.7,
+      "junk": 12.3,
+      "junk_ci": [
+        7.5,
+        19.6
+      ],
+      "bounds": {
+        "p1_q0": 50.8,
+        "p1_excl": 55.3,
+        "p1_q2": 58.9,
+        "junk_q0": 19.4,
+        "junk_excl": 12.3,
+        "junk_q2": 11.3
+      }
+    },
+    "D*_RRF_v1": {
+      "answered": 160,
+      "coverage_pct": 53.3,
+      "n012": 150,
+      "qmark": 10,
+      "dist": {
+        "2": 98,
+        "1": 40,
+        "0": 12,
+        "?": 10
+      },
+      "p1_strict": 65.3,
+      "p1_strict_ci": [
+        57.4,
+        72.5
+      ],
+      "p1_lenient": 92.0,
+      "junk": 8.0,
+      "junk_ci": [
+        4.6,
+        13.5
+      ],
+      "bounds": {
+        "p1_q0": 61.2,
+        "p1_excl": 65.3,
+        "p1_q2": 67.5,
+        "junk_q0": 13.8,
+        "junk_excl": 8.0,
+        "junk_q2": 7.5
+      }
+    },
+    "D**_hybrid_rrf_guard": {
+      "answered": 146,
+      "coverage_pct": 48.7,
+      "n012": 136,
+      "qmark": 10,
+      "dist": {
+        "2": 92,
+        "1": 37,
+        "0": 7,
+        "?": 10
+      },
+      "p1_strict": 67.6,
+      "p1_strict_ci": [
+        59.4,
+        74.9
+      ],
+      "p1_lenient": 94.9,
+      "junk": 5.1,
+      "junk_ci": [
+        2.5,
+        10.2
+      ],
+      "bounds": {
+        "p1_q0": 63.0,
+        "p1_excl": 67.6,
+        "p1_q2": 69.9,
+        "junk_q0": 11.6,
+        "junk_excl": 5.1,
+        "junk_q2": 4.8
+      }
+    }
+  },
+  "mminilm_combined_210": {
+    "total_ge_080": 210,
+    "matched_count": 11,
+    "matched_dist": {
+      "2": 11
+    },
+    "new_pool_count": 199,
+    "new_sampled_graded_012": 47,
+    "new_sampled_qmark": 15,
+    "new_sampled_dist": {
+      "1": 15,
+      "0": 18,
+      "2": 14,
+      "?": 15
+    },
+    "weighted_new_p1_strict_pct": 29.8,
+    "weighted_new_junk_pct": 38.3,
+    "combined_210_p1_strict_pct": 33.5,
+    "combined_210_junk_pct": 36.3
+  },
+  "linguist_bm25_lemma_qmarks": [
+    {
+      "lid": "L09",
+      "src_id": "R316",
+      "kok_grade": "0"
+    },
+    {
+      "lid": "L12",
+      "src_id": "R334",
+      "kok_grade": "0"
+    },
+    {
+      "lid": "L17",
+      "src_id": "R093",
+      "kok_grade": "0"
+    },
+    {
+      "lid": "L18",
+      "src_id": "R095",
+      "kok_grade": "0"
+    }
+  ],
+  "cat_stats_300": {
+    "2 слова (было пусто)": {
+      "total": 85,
+      "D**": {
+        "answered": 38,
+        "coverage_pct": 44.7,
+        "n012": 36,
+        "qmark": 2,
+        "dist": {
+          "2": 21,
+          "1": 13,
+          "0": 2,
+          "?": 2
+        },
+        "p1_strict": 58.3,
+        "p1_strict_ci": [
+          42.2,
+          72.9
+        ],
+        "p1_lenient": 94.4,
+        "junk": 5.6,
+        "junk_ci": [
+          1.5,
+          18.1
+        ],
+        "bounds": {
+          "p1_q0": 55.3,
+          "p1_excl": 58.3,
+          "p1_q2": 60.5,
+          "junk_q0": 10.5,
+          "junk_excl": 5.6,
+          "junk_q2": 5.3
+        }
+      },
+      "B_raw": {
+        "answered": 39,
+        "coverage_pct": 45.9,
+        "n012": 37,
+        "qmark": 2,
+        "dist": {
+          "2": 28,
+          "1": 7,
+          "0": 2,
+          "?": 2
+        },
+        "p1_strict": 75.7,
+        "p1_strict_ci": [
+          59.9,
+          86.6
+        ],
+        "p1_lenient": 94.6,
+        "junk": 5.4,
+        "junk_ci": [
+          1.5,
+          17.7
+        ],
+        "bounds": {
+          "p1_q0": 71.8,
+          "p1_excl": 75.7,
+          "p1_q2": 76.9,
+          "junk_q0": 10.3,
+          "junk_excl": 5.4,
+          "junk_q2": 5.1
+        }
+      },
+      "C_BM25_lemma": {
+        "answered": 23,
+        "coverage_pct": 27.1,
+        "n012": 23,
+        "qmark": 0,
+        "dist": {
+          "2": 18,
+          "1": 5,
+          "0": 0,
+          "?": 0
+        },
+        "p1_strict": 78.3,
+        "p1_strict_ci": [
+          58.1,
+          90.3
+        ],
+        "p1_lenient": 100.0,
+        "junk": 0.0,
+        "junk_ci": [
+          0.0,
+          14.3
+        ],
+        "bounds": {
+          "p1_q0": 78.3,
+          "p1_excl": 78.3,
+          "p1_q2": 78.3,
+          "junk_q0": 0.0,
+          "junk_excl": 0.0,
+          "junk_q2": 0.0
+        }
+      }
+    },
+    "2 слова (прочие)": {
+      "total": 70,
+      "D**": {
+        "answered": 55,
+        "coverage_pct": 78.6,
+        "n012": 50,
+        "qmark": 5,
+        "dist": {
+          "2": 36,
+          "1": 13,
+          "0": 1,
+          "?": 5
+        },
+        "p1_strict": 72.0,
+        "p1_strict_ci": [
+          58.3,
+          82.5
+        ],
+        "p1_lenient": 98.0,
+        "junk": 2.0,
+        "junk_ci": [
+          0.4,
+          10.5
+        ],
+        "bounds": {
+          "p1_q0": 65.5,
+          "p1_excl": 72.0,
+          "p1_q2": 74.5,
+          "junk_q0": 10.9,
+          "junk_excl": 2.0,
+          "junk_q2": 1.8
+        }
+      },
+      "B_raw": {
+        "answered": 60,
+        "coverage_pct": 85.7,
+        "n012": 49,
+        "qmark": 11,
+        "dist": {
+          "2": 39,
+          "1": 6,
+          "0": 4,
+          "?": 11
+        },
+        "p1_strict": 79.6,
+        "p1_strict_ci": [
+          66.4,
+          88.5
+        ],
+        "p1_lenient": 91.8,
+        "junk": 8.2,
+        "junk_ci": [
+          3.2,
+          19.2
+        ],
+        "bounds": {
+          "p1_q0": 65.0,
+          "p1_excl": 79.6,
+          "p1_q2": 83.3,
+          "junk_q0": 25.0,
+          "junk_excl": 8.2,
+          "junk_q2": 6.7
+        }
+      },
+      "C_BM25_lemma": {
+        "answered": 50,
+        "coverage_pct": 71.4,
+        "n012": 46,
+        "qmark": 4,
+        "dist": {
+          "2": 35,
+          "1": 8,
+          "0": 3,
+          "?": 4
+        },
+        "p1_strict": 76.1,
+        "p1_strict_ci": [
+          62.1,
+          86.1
+        ],
+        "p1_lenient": 93.5,
+        "junk": 6.5,
+        "junk_ci": [
+          2.2,
+          17.5
+        ],
+        "bounds": {
+          "p1_q0": 70.0,
+          "p1_excl": 76.1,
+          "p1_q2": 78.0,
+          "junk_q0": 14.0,
+          "junk_excl": 6.5,
+          "junk_q2": 6.0
+        }
+      }
+    },
+    "3–8 слов (фразы)": {
+      "total": 63,
+      "D**": {
+        "answered": 26,
+        "coverage_pct": 41.3,
+        "n012": 24,
+        "qmark": 2,
+        "dist": {
+          "2": 18,
+          "1": 5,
+          "0": 1,
+          "?": 2
+        },
+        "p1_strict": 75.0,
+        "p1_strict_ci": [
+          55.1,
+          88.0
+        ],
+        "p1_lenient": 95.8,
+        "junk": 4.2,
+        "junk_ci": [
+          0.7,
+          20.2
+        ],
+        "bounds": {
+          "p1_q0": 69.2,
+          "p1_excl": 75.0,
+          "p1_q2": 76.9,
+          "junk_q0": 11.5,
+          "junk_excl": 4.2,
+          "junk_q2": 3.8
+        }
+      },
+      "B_raw": {
+        "answered": 46,
+        "coverage_pct": 73.0,
+        "n012": 45,
+        "qmark": 1,
+        "dist": {
+          "2": 22,
+          "1": 15,
+          "0": 8,
+          "?": 1
+        },
+        "p1_strict": 48.9,
+        "p1_strict_ci": [
+          35.0,
+          63.0
+        ],
+        "p1_lenient": 82.2,
+        "junk": 17.8,
+        "junk_ci": [
+          9.3,
+          31.3
+        ],
+        "bounds": {
+          "p1_q0": 47.8,
+          "p1_excl": 48.9,
+          "p1_q2": 50.0,
+          "junk_q0": 19.6,
+          "junk_excl": 17.8,
+          "junk_q2": 17.4
+        }
+      },
+      "C_BM25_lemma": {
+        "answered": 13,
+        "coverage_pct": 20.6,
+        "n012": 13,
+        "qmark": 0,
+        "dist": {
+          "2": 10,
+          "1": 3,
+          "0": 0,
+          "?": 0
+        },
+        "p1_strict": 76.9,
+        "p1_strict_ci": [
+          49.7,
+          91.8
+        ],
+        "p1_lenient": 100.0,
+        "junk": 0.0,
+        "junk_ci": [
+          0.0,
+          22.8
+        ],
+        "bounds": {
+          "p1_q0": 76.9,
+          "p1_excl": 76.9,
+          "p1_q2": 76.9,
+          "junk_q0": 0.0,
+          "junk_excl": 0.0,
+          "junk_q2": 0.0
+        }
+      }
+    },
+    "> 8 слов (абзац/текст)": {
+      "total": 22,
+      "D**": {
+        "answered": 0,
+        "coverage_pct": 0.0,
+        "n012": 0,
+        "qmark": 0,
+        "dist": {
+          "2": 0,
+          "1": 0,
+          "0": 0,
+          "?": 0
+        },
+        "p1_strict": 0.0,
+        "p1_strict_ci": [
+          0.0,
+          0.0
+        ],
+        "p1_lenient": 0.0,
+        "junk": 0.0,
+        "junk_ci": [
+          0.0,
+          0.0
+        ],
+        "bounds": {
+          "p1_q0": 0.0,
+          "p1_excl": 0.0,
+          "p1_q2": 0.0,
+          "junk_q0": 0.0,
+          "junk_excl": 0.0,
+          "junk_q2": 0.0
+        }
+      },
+      "B_raw": {
+        "answered": 22,
+        "coverage_pct": 100.0,
+        "n012": 17,
+        "qmark": 5,
+        "dist": {
+          "2": 7,
+          "1": 10,
+          "0": 0,
+          "?": 5
+        },
+        "p1_strict": 41.2,
+        "p1_strict_ci": [
+          21.6,
+          64.0
+        ],
+        "p1_lenient": 100.0,
+        "junk": 0.0,
+        "junk_ci": [
+          0.0,
+          18.4
+        ],
+        "bounds": {
+          "p1_q0": 31.8,
+          "p1_excl": 41.2,
+          "p1_q2": 54.5,
+          "junk_q0": 22.7,
+          "junk_excl": 0.0,
+          "junk_q2": 0.0
+        }
+      },
+      "C_BM25_lemma": {
+        "answered": 0,
+        "coverage_pct": 0.0,
+        "n012": 0,
+        "qmark": 0,
+        "dist": {
+          "2": 0,
+          "1": 0,
+          "0": 0,
+          "?": 0
+        },
+        "p1_strict": 0.0,
+        "p1_strict_ci": [
+          0.0,
+          0.0
+        ],
+        "p1_lenient": 0.0,
+        "junk": 0.0,
+        "junk_ci": [
+          0.0,
+          0.0
+        ],
+        "bounds": {
+          "p1_q0": 0.0,
+          "p1_excl": 0.0,
+          "p1_q2": 0.0,
+          "junk_q0": 0.0,
+          "junk_excl": 0.0,
+          "junk_q2": 0.0
+        }
+      }
+    },
+    "Нен./смеш./грязн. ввод": {
+      "total": 60,
+      "D**": {
+        "answered": 27,
+        "coverage_pct": 45.0,
+        "n012": 26,
+        "qmark": 1,
+        "dist": {
+          "2": 17,
+          "1": 6,
+          "0": 3,
+          "?": 1
+        },
+        "p1_strict": 65.4,
+        "p1_strict_ci": [
+          46.2,
+          80.6
+        ],
+        "p1_lenient": 88.5,
+        "junk": 11.5,
+        "junk_ci": [
+          4.0,
+          29.0
+        ],
+        "bounds": {
+          "p1_q0": 63.0,
+          "p1_excl": 65.4,
+          "p1_q2": 66.7,
+          "junk_q0": 14.8,
+          "junk_excl": 11.5,
+          "junk_q2": 11.1
+        }
+      },
+      "B_raw": {
+        "answered": 34,
+        "coverage_pct": 56.7,
+        "n012": 30,
+        "qmark": 4,
+        "dist": {
+          "2": 19,
+          "1": 7,
+          "0": 4,
+          "?": 4
+        },
+        "p1_strict": 63.3,
+        "p1_strict_ci": [
+          45.5,
+          78.1
+        ],
+        "p1_lenient": 86.7,
+        "junk": 13.3,
+        "junk_ci": [
+          5.3,
+          29.7
+        ],
+        "bounds": {
+          "p1_q0": 55.9,
+          "p1_excl": 63.3,
+          "p1_q2": 67.6,
+          "junk_q0": 23.5,
+          "junk_excl": 13.3,
+          "junk_q2": 11.8
+        }
+      },
+      "C_BM25_lemma": {
+        "answered": 18,
+        "coverage_pct": 30.0,
+        "n012": 17,
+        "qmark": 1,
+        "dist": {
+          "2": 12,
+          "1": 3,
+          "0": 2,
+          "?": 1
+        },
+        "p1_strict": 70.6,
+        "p1_strict_ci": [
+          46.9,
+          86.7
+        ],
+        "p1_lenient": 88.2,
+        "junk": 11.8,
+        "junk_ci": [
+          3.3,
+          34.3
+        ],
+        "bounds": {
+          "p1_q0": 66.7,
+          "p1_excl": 70.6,
+          "p1_q2": 72.2,
+          "junk_q0": 16.7,
+          "junk_excl": 11.8,
+          "junk_q2": 11.1
+        }
+      }
+    }
+  },
+  "mcnemar_300_m8": [
+    {
+      "other": "C0_BM25_surface",
+      "metric": "R@1",
+      "union_d2_wins": 42,
+      "union_other_wins": 6,
+      "p_raw_union": 1e-07,
+      "inter_n": 70,
+      "inter_d2_wins": 4,
+      "inter_other_wins": 4,
+      "p_raw_inter": 1.0,
+      "p_holm_m8": 8.1e-07
+    },
+    {
+      "other": "D0_CharTFIDF_0.62",
+      "metric": "R@1",
+      "union_d2_wins": 34,
+      "union_other_wins": 5,
+      "p_raw_union": 2.43e-06,
+      "inter_n": 102,
+      "inter_d2_wins": 15,
+      "inter_other_wins": 3,
+      "p_raw_inter": 0.00753784,
+      "p_holm_m8": 1.701e-05
+    },
+    {
+      "other": "B_raw",
+      "metric": "err0",
+      "union_d2_wins": 17,
+      "union_other_wins": 6,
+      "p_raw_union": 0.03468966,
+      "inter_n": 109,
+      "inter_d2_wins": 8,
+      "inter_other_wins": 2,
+      "p_raw_inter": 0.109375,
+      "p_holm_m8": 0.13875866
+    },
+    {
+      "other": "C_BM25_lemma",
+      "metric": "R@1",
+      "union_d2_wins": 29,
+      "union_other_wins": 12,
+      "p_raw_union": 0.01150779,
+      "inter_n": 93,
+      "inter_d2_wins": 5,
+      "inter_other_wins": 11,
+      "p_raw_inter": 0.21011353,
+      "p_holm_m8": 0.05753895
+    },
+    {
+      "other": "B_raw",
+      "metric": "R@1",
+      "union_d2_wins": 24,
+      "union_other_wins": 47,
+      "p_raw_union": 0.00855454,
+      "inter_n": 109,
+      "inter_d2_wins": 13,
+      "inter_other_wins": 15,
+      "p_raw_inter": 0.85055402,
+      "p_holm_m8": 0.05132723
+    },
+    {
+      "other": "B_bi",
+      "metric": "err0",
+      "union_d2_wins": 14,
+      "union_other_wins": 6,
+      "p_raw_union": 0.1153183,
+      "inter_n": 92,
+      "inter_d2_wins": 7,
+      "inter_other_wins": 1,
+      "p_raw_inter": 0.0703125,
+      "p_holm_m8": 0.3459549
+    },
+    {
+      "other": "D*_RRF_v1",
+      "metric": "R@1",
+      "union_d2_wins": 3,
+      "union_other_wins": 9,
+      "p_raw_union": 0.14599609,
+      "inter_n": 135,
+      "inter_d2_wins": 3,
+      "inter_other_wins": 4,
+      "p_raw_inter": 1.0,
+      "p_holm_m8": 0.3459549
+    },
+    {
+      "other": "D*_RRF_v1",
+      "metric": "err0",
+      "union_d2_wins": 6,
+      "union_other_wins": 1,
+      "p_raw_union": 0.125,
+      "inter_n": 135,
+      "inter_d2_wins": 2,
+      "inter_other_wins": 1,
+      "p_raw_inter": 1.0,
+      "p_holm_m8": 0.3459549
+    }
+  ],
+  "d2_refusals_breakdown_300": {
+    "mono_only_tier3": 19,
+    "empty_tier4": 114,
+    "too_long_gt8": 21
+  },
+  "d2_errors_after_audit": [
+    {
+      "q_idx": 43,
+      "cat": "2 слова (было пусто)",
+      "query": "[redacted]",
+      "p": "[redacted]",
+      "c": "[redacted]",
+      "grade_raw": "0"
+    },
+    {
+      "q_idx": 84,
+      "cat": "2 слова (было пусто)",
+      "query": "[redacted]",
+      "p": "[redacted]",
+      "c": "[redacted]",
+      "grade_raw": "1"
+    },
+    {
+      "q_idx": 101,
+      "cat": "2 слова (прочие)",
+      "query": "[redacted]",
+      "p": "[redacted]",
+      "c": "[redacted]",
+      "grade_raw": "1"
+    },
+    {
+      "q_idx": 214,
+      "cat": "3–8 слов (фразы)",
+      "query": "[redacted]",
+      "p": "[redacted]",
+      "c": "[redacted]",
+      "grade_raw": "1"
+    },
+    {
+      "q_idx": 253,
+      "cat": "Нен./смеш./грязн. ввод",
+      "query": "[redacted]",
+      "p": "[redacted]",
+      "c": "[redacted]",
+      "grade_raw": "0"
+    },
+    {
+      "q_idx": 255,
+      "cat": "Нен./смеш./грязн. ввод",
+      "query": "[redacted]",
+      "p": "[redacted]",
+      "c": "[redacted]",
+      "grade_raw": "0"
+    },
+    {
+      "q_idx": 283,
+      "cat": "Нен./смеш./грязн. ввод",
+      "query": "[redacted]",
+      "p": "[redacted]",
+      "c": "[redacted]",
+      "grade_raw": "0"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "source_note": "Offline zero-shot encoder comparison on 200 NN-RU raw lemma pairs and 150 RU-RU synonym pairs (2026-12-29).",
+  "note_reproducibility": "Integer hit counts below are exact reconstructions from reported 3-decimal percentages (random.seed(42)); k/n matches reported values.",
+  "nn_ru_raw_lemmas": {
+    "n": 200,
+    "models": {
+      "mMiniLM-L12": {
+        "p1_k": 2,
+        "p1_pct": 1.0,
+        "p1_ci95": [
+          0.3,
+          3.6
+        ],
+        "p5_k": 6,
+        "p5_pct": 3.0,
+        "p5_ci95": [
+          1.4,
+          6.4
+        ],
+        "mrr": 0.034,
+        "pos_cos": 0.697,
+        "neg_cos": 0.696,
+        "margin": 0.002
+      },
+      "mE5-small": {
+        "p1_k": 5,
+        "p1_pct": 2.5,
+        "p1_ci95": [
+          1.1,
+          5.7
+        ],
+        "p5_k": 11,
+        "p5_pct": 5.5,
+        "p5_ci95": [
+          3.1,
+          9.6
+        ],
+        "mrr": 0.055,
+        "pos_cos": 0.836,
+        "neg_cos": 0.832,
+        "margin": 0.004
+      },
+      "BGE-M3": {
+        "p1_k": 4,
+        "p1_pct": 2.0,
+        "p1_ci95": [
+          0.8,
+          5.0
+        ],
+        "p5_k": 9,
+        "p5_pct": 4.5,
+        "p5_ci95": [
+          2.4,
+          8.3
+        ],
+        "mrr": 0.045,
+        "pos_cos": 0.442,
+        "neg_cos": 0.433,
+        "margin": 0.009
+      }
+    }
+  },
+  "ru_ru_synonyms": {
+    "n": 150,
+    "models": {
+      "mMiniLM-L12": {
+        "p1_k": 17,
+        "p1_pct": 11.3,
+        "p1_ci95": [
+          7.2,
+          17.4
+        ],
+        "p5_k": 47,
+        "p5_pct": 31.3,
+        "p5_ci95": [
+          24.5,
+          39.1
+        ],
+        "mrr": 0.208,
+        "pos_cos": 0.824,
+        "neg_cos": 0.747,
+        "margin": 0.077
+      },
+      "mE5-small": {
+        "p1_k": 22,
+        "p1_pct": 14.7,
+        "p1_ci95": [
+          9.9,
+          21.2
+        ],
+        "p5_k": 51,
+        "p5_pct": 34.0,
+        "p5_ci95": [
+          26.9,
+          41.9
+        ],
+        "mrr": 0.25,
+        "pos_cos": 0.875,
+        "neg_cos": 0.85,
+        "margin": 0.025
+      },
+      "BGE-M3": {
+        "p1_k": 52,
+        "p1_pct": 34.7,
+        "p1_ci95": [
+          27.5,
+          42.6
+        ],
+        "p5_k": 91,
+        "p5_pct": 60.7,
+        "p5_ci95": [
+          52.7,
+          68.1
+        ],
+        "mrr": 0.469,
+        "pos_cos": 0.705,
+        "neg_cos": 0.555,
+        "margin": 0.15
+      }
+    }
+  }
+}

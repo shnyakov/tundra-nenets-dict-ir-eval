@@ -1,0 +1,342 @@
+{
+  "prev_summary": {
+    "n_unique_tokens": 34337,
+    "raw_total_s": 1.65,
+    "raw_ms_per_unique_tok": 0.048,
+    "norm_total_s": 1.62,
+    "norm_ms_per_unique_tok": 0.047,
+    "corpus_all_raw": {
+      "types_hit": 13024,
+      "types_total": 34214,
+      "types_pct": 38.1,
+      "tokens_hit": 58811,
+      "tokens_total": 102967,
+      "tokens_pct": 57.1
+    },
+    "corpus_all_norm": {
+      "types_hit": 17521,
+      "types_total": 34214,
+      "types_pct": 51.2,
+      "tokens_hit": 73522,
+      "tokens_total": 102967,
+      "tokens_pct": 71.4
+    },
+    "corpus_len3_raw": {
+      "types_hit": 12950,
+      "types_total": 34062,
+      "types_pct": 38.0,
+      "tokens_hit": 55709,
+      "tokens_total": 97907,
+      "tokens_pct": 56.9
+    },
+    "corpus_len3_norm": {
+      "types_hit": 17449,
+      "types_total": 34062,
+      "types_pct": 51.2,
+      "tokens_hit": 70436,
+      "tokens_total": 97907,
+      "tokens_pct": 71.9
+    },
+    "query_nn_raw": {
+      "dev300": {
+        "types_hit": 101,
+        "types_total": 181,
+        "types_pct": 55.8,
+        "tokens_hit": 123,
+        "tokens_total": 209,
+        "tokens_pct": 58.9
+      },
+      "k60": {
+        "types_hit": 1,
+        "types_total": 9,
+        "types_pct": 11.1,
+        "tokens_hit": 1,
+        "tokens_total": 9,
+        "tokens_pct": 11.1
+      },
+      "h79": {
+        "types_hit": 9,
+        "types_total": 26,
+        "types_pct": 34.6,
+        "tokens_hit": 10,
+        "tokens_total": 27,
+        "tokens_pct": 37.0
+      }
+    },
+    "query_nn_norm": {
+      "dev300": {
+        "types_hit": 106,
+        "types_total": 181,
+        "types_pct": 58.6,
+        "tokens_hit": 127,
+        "tokens_total": 209,
+        "tokens_pct": 60.8
+      },
+      "k60": {
+        "types_hit": 4,
+        "types_total": 9,
+        "types_pct": 44.4,
+        "tokens_hit": 4,
+        "tokens_total": 9,
+        "tokens_pct": 44.4
+      },
+      "h79": {
+        "types_hit": 9,
+        "types_total": 26,
+        "types_pct": 34.6,
+        "tokens_hit": 10,
+        "tokens_total": 27,
+        "tokens_pct": 37.0
+      }
+    },
+    "samples": {
+      "хаюʼʼӈав": {
+        "raw": [],
+        "norm_tok": "хаюˮңав",
+        "norm": [
+          "хаюць"
+        ]
+      },
+      "мелʼʼмана": {
+        "raw": [],
+        "norm_tok": "мелˮмана",
+        "norm": [
+          "мелˮмана"
+        ]
+      },
+      "ӈаноˮ": {
+        "raw": [
+          "ңано"
+        ],
+        "norm_tok": "ңаноˮ",
+        "norm": [
+          "ңано"
+        ]
+      },
+      "ӈаноʼ": {
+        "raw": [
+          "ңано"
+        ],
+        "norm_tok": "ңано’",
+        "norm": [
+          "ңано"
+        ]
+      },
+      "нидмʼ": {
+        "raw": [
+          "нись",
+          "ни"
+        ],
+        "norm_tok": "нидм’",
+        "norm": [
+          "нись",
+          "ни"
+        ]
+      },
+      "хамадаˮ": {
+        "raw": [
+          "хама",
+          "хамадась"
+        ],
+        "norm_tok": "хамадаˮ",
+        "norm": [
+          "хама",
+          "хамадась"
+        ]
+      },
+      "яля": {
+        "raw": [
+          "яля"
+        ],
+        "norm_tok": "яля",
+        "norm": [
+          "яля"
+        ]
+      },
+      "пыдар": {
+        "raw": [
+          "пыхыд",
+          "пыдар"
+        ],
+        "norm_tok": "пыдар",
+        "norm": [
+          "пыхыд",
+          "пыдар"
+        ]
+      }
+    }
+  },
+  "corpus_all": {
+    "types_total": 34214,
+    "tokens_total": 102967,
+    "recog_types_pct": 51.2,
+    "recog_tokens_pct": 71.4,
+    "recog_types": 17521,
+    "recog_tokens": 73522,
+    "strict_identity_types": 2099,
+    "strict_identity_tokens": 16912,
+    "strict_identity_share_of_hits_pct": 23.0,
+    "c0_identity_tokens": 23650,
+    "nonid_any_tokens_pct": 55.0,
+    "nonid_c0_tokens_pct": 48.4,
+    "ambig_types": 3740,
+    "ambig_types_pct_of_hits": 21.3,
+    "ambig_tokens": 27567,
+    "ambig_tokens_pct_of_hits": 37.5,
+    "self_buried_types": 450,
+    "self_buried_tokens": 8731,
+    "self_buried_pct_of_hits": 11.9
+  },
+  "corpus_len3": {
+    "types_total": 34062,
+    "tokens_total": 97907,
+    "recog_types_pct": 51.2,
+    "recog_tokens_pct": 71.9,
+    "recog_types": 17449,
+    "recog_tokens": 70436,
+    "strict_identity_types": 2074,
+    "strict_identity_tokens": 15398,
+    "strict_identity_share_of_hits_pct": 21.9,
+    "c0_identity_tokens": 21624,
+    "nonid_any_tokens_pct": 56.2,
+    "nonid_c0_tokens_pct": 49.9,
+    "ambig_types": 3707,
+    "ambig_types_pct_of_hits": 21.2,
+    "ambig_tokens": 26216,
+    "ambig_tokens_pct_of_hits": 37.2,
+    "self_buried_types": 437,
+    "self_buried_tokens": 7976,
+    "self_buried_pct_of_hits": 11.3
+  },
+  "query_inspect": {
+    "dev300": {
+      "all_types": 181,
+      "all_tokens": 209,
+      "raw_hit_types": 101,
+      "raw_hit_tokens": 123,
+      "norm_hit_types": 106,
+      "norm_hit_tokens": 127,
+      "k60_tokens_detail": null
+    },
+    "k60": {
+      "all_types": 9,
+      "all_tokens": 9,
+      "raw_hit_types": 1,
+      "raw_hit_tokens": 1,
+      "norm_hit_types": 4,
+      "norm_hit_tokens": 4,
+      "k60_tokens_detail": {
+        "тюху": [],
+        "ямаʼ": [
+          "ямʼ"
+        ],
+        "няхарʼʼ": [
+          "няхарˮ"
+        ],
+        "по": [
+          "по"
+        ],
+        "аʼа": [],
+        "нинзи": [],
+        "талʼʼма": [
+          "талась",
+          "талˮма"
+        ],
+        "нэʼра": [],
+        "маʼʼлам": []
+      }
+    },
+    "h79": {
+      "all_types": 26,
+      "all_tokens": 27,
+      "raw_hit_types": 9,
+      "raw_hit_tokens": 10,
+      "norm_hit_types": 9,
+      "norm_hit_tokens": 10,
+      "k60_tokens_detail": null
+    }
+  },
+  "sample_check": {
+    "нидмʼ": {
+      "norm": "нидм’",
+      "raw_fst": [
+        "ни",
+        "нись"
+      ],
+      "norm_fst": [
+        "ни",
+        "нись"
+      ]
+    },
+    "вадетаʼ": {
+      "norm": "вадета’",
+      "raw_fst": [],
+      "norm_fst": [
+        "вадетась",
+        "вадець"
+      ]
+    },
+    "вадета’": {
+      "norm": "вадета’",
+      "raw_fst": [
+        "вадетась",
+        "вадець"
+      ],
+      "norm_fst": [
+        "вадетась",
+        "вадець"
+      ]
+    },
+    "пилиʼ": {
+      "norm": "пили’",
+      "raw_fst": [],
+      "norm_fst": [
+        "пилиˮ"
+      ]
+    },
+    "пили’": {
+      "norm": "пили’",
+      "raw_fst": [
+        "пилиˮ"
+      ],
+      "norm_fst": [
+        "пилиˮ"
+      ]
+    },
+    "ӈэяʼ": {
+      "norm": "ңэя’",
+      "raw_fst": [],
+      "norm_fst": [
+        "ңэсь",
+        "ңэць"
+      ]
+    },
+    "ңэя’": {
+      "norm": "ңэя’",
+      "raw_fst": [
+        "ңэсь",
+        "ңэць"
+      ],
+      "norm_fst": [
+        "ңэсь",
+        "ңэць"
+      ]
+    },
+    "хаюʼʼӈав": {
+      "norm": "хаюˮңав",
+      "raw_fst": [],
+      "norm_fst": [
+        "хаюць"
+      ]
+    },
+    "хаюˮңав": {
+      "norm": "хаюˮңав",
+      "raw_fst": [
+        "хаюць"
+      ],
+      "norm_fst": [
+        "хаюць"
+      ]
+    }
+  }
+}

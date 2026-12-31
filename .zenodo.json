@@ -1,0 +1,34 @@
+{
+  "title": "Tundra Nenets Online Dictionary: Failure Diagnostics and Hybrid Bilingual Retrieval Evaluation Bundle",
+  "description": "Minimal PII-free, aggregate evaluation dataset and statistical analysis code accompanying the study 'Failure Diagnostics and Hybrid Bilingual Retrieval with Controlled Abstention in a Low-Resource Online Dictionary' (P. Y. Shnyakov, E. S. Kokanova, A. S. Epimakhova; Northern (Arctic) Federal University). Contains aggregate metrics, hypothesis-test registries, within-team agreement summaries, CPU latency/RSS benchmarks, zero-shot encoder checks, and anonymized ratings. Excludes raw user query logs, dictionary entry text pairs, personal data, IP addresses, and the internal morphological analyzer.",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Shnyakov, Pavel Yevgenyevich",
+      "affiliation": "Northern (Arctic) Federal University named after M. V. Lomonosov",
+      "orcid": "0009-0004-5147-6647"
+    },
+    {
+      "name": "Kokanova, Elena Sergeyevna",
+      "affiliation": "Northern (Arctic) Federal University named after M. V. Lomonosov",
+      "orcid": "0000-0001-6623-5636"
+    },
+    {
+      "name": "Epimakhova, Alexandra Sergeyevna",
+      "affiliation": "Northern (Arctic) Federal University named after M. V. Lomonosov",
+      "orcid": "0009-0001-0282-5239"
+    }
+  ],
+  "keywords": [
+    "Tundra Nenets",
+    "low-resource languages",
+    "online dictionary",
+    "bilingual information retrieval",
+    "selective prediction",
+    "hybrid search",
+    "reproducibility"
+  ],
+  "language": "eng",
+  "version": "1.0.0"
+}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this evaluation bundle, please cite it as below."
+title: "Tundra Nenets Online Dictionary: Failure Diagnostics and Hybrid Bilingual Retrieval Evaluation Bundle"
+authors:
+  - family-names: Shnyakov
+    given-names: Pavel Yevgenyevich
+    orcid: "https://orcid.org/0009-0004-5147-6647"
+  - family-names: Kokanova
+    given-names: Elena Sergeyevna
+    orcid: "https://orcid.org/0000-0001-6623-5636"
+  - family-names: Epimakhova
+    given-names: Alexandra Sergeyevna
+    orcid: "https://orcid.org/0009-0001-0282-5239"
+date-released: 2026-12-31
+version: 1.0.0
+repository-code: "https://github.com/shnyakov/tundra-nenets-dict-ir-eval"
+license: CC-BY-4.0

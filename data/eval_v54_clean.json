@@ -1,0 +1,990 @@
+{
+  "bm25_lemma_k60_aurc_v42": {
+    "aurc_40_excl_pct": 8.18,
+    "aurc_40_opt_pct": 8.18,
+    "aurc_40_pess_pct": 10.0,
+    "aurc_full_excl_pct": 8.18,
+    "risk_at_10pct": 0.0,
+    "risk_at_20pct": 16.7,
+    "risk_at_30pct": 11.1,
+    "risk_at_40pct": 8.3
+  },
+  "internal_nn_lemmatizer_glottal_preserved": {
+    "types_len3_plus": 34052,
+    "types_with_candidate": 15483,
+    "tokens_len3_plus": 97682,
+    "tokens_with_candidate": 43267,
+    "tokens_pct": 44.3
+  },
+  "giella_stats": {
+    "types_total": 34062,
+    "tokens_total": 97907,
+    "recog_types_pct": 51.2,
+    "recog_tokens_pct": 71.9,
+    "recog_types": 17449,
+    "recog_tokens": 70436,
+    "strict_identity_types": 2074,
+    "strict_identity_tokens": 15398,
+    "strict_identity_share_of_hits_pct": 21.9,
+    "c0_identity_tokens": 21624,
+    "nonid_any_tokens_pct": 56.2,
+    "nonid_c0_tokens_pct": 49.9,
+    "ambig_types": 3707,
+    "ambig_types_pct_of_hits": 21.2,
+    "ambig_tokens": 26216,
+    "ambig_tokens_pct_of_hits": 37.2,
+    "self_buried_types": 437,
+    "self_buried_tokens": 7976,
+    "self_buried_pct_of_hits": 11.3
+  },
+  "giella_stats_all": {
+    "types_total": 34214,
+    "tokens_total": 102967,
+    "recog_types_pct": 51.2,
+    "recog_tokens_pct": 71.4,
+    "recog_types": 17521,
+    "recog_tokens": 73522,
+    "strict_identity_types": 2099,
+    "strict_identity_tokens": 16912,
+    "strict_identity_share_of_hits_pct": 23.0,
+    "c0_identity_tokens": 23650,
+    "nonid_any_tokens_pct": 55.0,
+    "nonid_c0_tokens_pct": 48.4,
+    "ambig_types": 3740,
+    "ambig_types_pct_of_hits": 21.3,
+    "ambig_tokens": 27567,
+    "ambig_tokens_pct_of_hits": 37.5,
+    "self_buried_types": 450,
+    "self_buried_tokens": 8731,
+    "self_buried_pct_of_hits": 11.9
+  },
+  "query_inspect": {
+    "dev300": {
+      "all_types": 181,
+      "all_tokens": 209,
+      "raw_hit_types": 101,
+      "raw_hit_tokens": 123,
+      "norm_hit_types": 106,
+      "norm_hit_tokens": 127,
+      "k60_tokens_detail": null
+    },
+    "k60": {
+      "all_types": 9,
+      "all_tokens": 9,
+      "raw_hit_types": 1,
+      "raw_hit_tokens": 1,
+      "norm_hit_types": 4,
+      "norm_hit_tokens": 4,
+      "k60_tokens_detail": {
+        "тюху": [],
+        "ямаʼ": [
+          "ямʼ"
+        ],
+        "няхарʼʼ": [
+          "няхарˮ"
+        ],
+        "по": [
+          "по"
+        ],
+        "аʼа": [],
+        "нинзи": [],
+        "талʼʼма": [
+          "талась",
+          "талˮма"
+        ],
+        "нэʼра": [],
+        "маʼʼлам": []
+      }
+    },
+    "h79": {
+      "all_types": 26,
+      "all_tokens": 27,
+      "raw_hit_types": 9,
+      "raw_hit_tokens": 10,
+      "norm_hit_types": 9,
+      "norm_hit_tokens": 10,
+      "k60_tokens_detail": null
+    }
+  },
+  "giella_bm25_eval": {
+    "self_pref": {
+      "dev300": {
+        "n_total": 300,
+        "answered": 93,
+        "coverage_pct": 31.0,
+        "n012": 84,
+        "qmark": 2,
+        "ungraded": 7,
+        "dist": {
+          "2": 67,
+          "1": 15,
+          "0": 2,
+          "?": 2,
+          "ungraded": 7
+        },
+        "p1_strict": 79.8,
+        "p1_strict_ci": [
+          70.0,
+          87.0
+        ],
+        "p1_lenient": 97.6,
+        "err0": 2.4,
+        "err0_ci": [
+          0.7,
+          8.3
+        ],
+        "r1_strict": 22.3,
+        "r1_lenient": 27.3,
+        "U_025_10": null,
+        "U_050_05": null,
+        "U_025_20": null,
+        "U_suppressed_due_to_ungraded": true,
+        "bounds_err0": {
+          "optimistic_pct": 2.2,
+          "excl_pct": 2.4,
+          "pessimistic_pct": 11.8
+        }
+      },
+      "k60": {
+        "n_total": 60,
+        "answered": 19,
+        "coverage_pct": 31.7,
+        "n012": 17,
+        "qmark": 0,
+        "ungraded": 2,
+        "dist": {
+          "2": 16,
+          "1": 1,
+          "0": 0,
+          "?": 0,
+          "ungraded": 2
+        },
+        "p1_strict": 94.1,
+        "p1_strict_ci": [
+          73.0,
+          99.0
+        ],
+        "p1_lenient": 100.0,
+        "err0": 0.0,
+        "err0_ci": [
+          0.0,
+          18.4
+        ],
+        "r1_strict": 26.7,
+        "r1_lenient": 28.3,
+        "U_025_10": null,
+        "U_050_05": null,
+        "U_025_20": null,
+        "U_suppressed_due_to_ungraded": true,
+        "bounds_err0": {
+          "optimistic_pct": 0.0,
+          "excl_pct": 0.0,
+          "pessimistic_pct": 10.5
+        }
+      },
+      "h79": {
+        "n_total": 79,
+        "answered": 18,
+        "coverage_pct": 22.8,
+        "n012": 12,
+        "qmark": 0,
+        "ungraded": 6,
+        "dist": {
+          "2": 3,
+          "1": 9,
+          "0": 0,
+          "?": 0,
+          "ungraded": 6
+        },
+        "p1_strict": 25.0,
+        "p1_strict_ci": [
+          8.9,
+          53.2
+        ],
+        "p1_lenient": 100.0,
+        "err0": 0.0,
+        "err0_ci": [
+          0.0,
+          24.2
+        ],
+        "r1_strict": 3.8,
+        "r1_lenient": 15.2,
+        "U_025_10": null,
+        "U_050_05": null,
+        "U_025_20": null,
+        "U_suppressed_due_to_ungraded": true,
+        "bounds_err0": {
+          "optimistic_pct": 0.0,
+          "excl_pct": 0.0,
+          "pessimistic_pct": 33.3
+        }
+      }
+    },
+    "first_cand": {
+      "dev300": {
+        "n_total": 300,
+        "answered": 94,
+        "coverage_pct": 31.3,
+        "n012": 84,
+        "qmark": 2,
+        "ungraded": 8,
+        "dist": {
+          "2": 67,
+          "1": 15,
+          "0": 2,
+          "?": 2,
+          "ungraded": 8
+        },
+        "p1_strict": 79.8,
+        "p1_strict_ci": [
+          70.0,
+          87.0
+        ],
+        "p1_lenient": 97.6,
+        "err0": 2.4,
+        "err0_ci": [
+          0.7,
+          8.3
+        ],
+        "r1_strict": 22.3,
+        "r1_lenient": 27.3,
+        "U_025_10": null,
+        "U_050_05": null,
+        "U_025_20": null,
+        "U_suppressed_due_to_ungraded": true,
+        "bounds_err0": {
+          "optimistic_pct": 2.1,
+          "excl_pct": 2.4,
+          "pessimistic_pct": 12.8
+        }
+      },
+      "k60": {
+        "n_total": 60,
+        "answered": 19,
+        "coverage_pct": 31.7,
+        "n012": 17,
+        "qmark": 0,
+        "ungraded": 2,
+        "dist": {
+          "2": 16,
+          "1": 1,
+          "0": 0,
+          "?": 0,
+          "ungraded": 2
+        },
+        "p1_strict": 94.1,
+        "p1_strict_ci": [
+          73.0,
+          99.0
+        ],
+        "p1_lenient": 100.0,
+        "err0": 0.0,
+        "err0_ci": [
+          0.0,
+          18.4
+        ],
+        "r1_strict": 26.7,
+        "r1_lenient": 28.3,
+        "U_025_10": null,
+        "U_050_05": null,
+        "U_025_20": null,
+        "U_suppressed_due_to_ungraded": true,
+        "bounds_err0": {
+          "optimistic_pct": 0.0,
+          "excl_pct": 0.0,
+          "pessimistic_pct": 10.5
+        }
+      },
+      "h79": {
+        "n_total": 79,
+        "answered": 18,
+        "coverage_pct": 22.8,
+        "n012": 12,
+        "qmark": 0,
+        "ungraded": 6,
+        "dist": {
+          "2": 3,
+          "1": 9,
+          "0": 0,
+          "?": 0,
+          "ungraded": 6
+        },
+        "p1_strict": 25.0,
+        "p1_strict_ci": [
+          8.9,
+          53.2
+        ],
+        "p1_lenient": 100.0,
+        "err0": 0.0,
+        "err0_ci": [
+          0.0,
+          24.2
+        ],
+        "r1_strict": 3.8,
+        "r1_lenient": 15.2,
+        "U_025_10": null,
+        "U_050_05": null,
+        "U_025_20": null,
+        "U_suppressed_due_to_ungraded": true,
+        "bounds_err0": {
+          "optimistic_pct": 0.0,
+          "excl_pct": 0.0,
+          "pessimistic_pct": 33.3
+        }
+      }
+    }
+  },
+  "diffs_internal_vs_giella_self_pref": {
+    "dev300": {
+      "same_top1": 80,
+      "diff_top1": 10,
+      "only_internal": 14,
+      "only_giella": 3
+    },
+    "k60": {
+      "same_top1": 16,
+      "diff_top1": 3,
+      "only_internal": 6,
+      "only_giella": 0
+    },
+    "h79": {
+      "same_top1": 14,
+      "diff_top1": 3,
+      "only_internal": 5,
+      "only_giella": 1
+    }
+  },
+  "strict_mcnemar_recheck": {
+    "k60_D2_vs_mE5p30_R1": {
+      "1st_better": 6,
+      "2nd_better": 1,
+      "skipped_ungraded": 17,
+      "p_raw": 0.125
+    },
+    "k60_D2_vs_mE5p30_err0": {
+      "1st_better": 2,
+      "2nd_better": 1,
+      "skipped_ungraded": 17,
+      "p_raw": 1.0
+    },
+    "k60_D2_vs_BGErrfp30_R1": {
+      "1st_better": 8,
+      "2nd_better": 1,
+      "skipped_ungraded": 0,
+      "p_raw": 0.03906
+    },
+    "k60_D2_vs_BGErrfp30_err0": {
+      "1st_better": 3,
+      "2nd_better": 1,
+      "skipped_ungraded": 0,
+      "p_raw": 0.625
+    },
+    "h79_D2_vs_mE5p_R1_lenient": {
+      "1st_better": 0,
+      "2nd_better": 4,
+      "skipped_ungraded": 66,
+      "p_raw": 0.125
+    },
+    "h79_D2_vs_mE5p_R1": {
+      "1st_better": 0,
+      "2nd_better": 2,
+      "skipped_ungraded": 66,
+      "p_raw": 0.5
+    },
+    "h79_D2_vs_mE5p_err0": {
+      "1st_better": 0,
+      "2nd_better": 2,
+      "skipped_ungraded": 66,
+      "p_raw": 0.5
+    },
+    "h79_D2_vs_BGErrfp_err0": {
+      "1st_better": 19,
+      "2nd_better": 2,
+      "skipped_ungraded": 0,
+      "p_raw": 0.00022
+    },
+    "h79_D2_vs_BGErrfp_R1_lenient": {
+      "1st_better": 5,
+      "2nd_better": 25,
+      "skipped_ungraded": 0,
+      "p_raw": 0.00032
+    },
+    "h79_D2_vs_BM25lem_R1_lenient": {
+      "1st_better": 10,
+      "2nd_better": 0,
+      "skipped_ungraded": 6,
+      "p_raw": 0.00195
+    },
+    "h79_D2_grades_on_6_BM25lem_ungraded": {
+      "0": 1,
+      "1": 5
+    }
+  },
+  "global_holm_42_strict_sig": [
+    {
+      "family": "expl",
+      "pair": "BM25 леммы / словоформы",
+      "metric": "Покрытие",
+      "first_better": 27,
+      "second_better": 2,
+      "p_raw": 1.6242e-06,
+      "p_holm_global_42_strict": 7e-05
+    },
+    {
+      "family": "dev_m8",
+      "pair": "Гибрид / C0_BM25_surface",
+      "metric": "R@1",
+      "first_better": 42,
+      "second_better": 6,
+      "p_raw": 1e-07,
+      "p_holm_global_42_strict": 0.0
+    },
+    {
+      "family": "dev_m8",
+      "pair": "Гибрид / D0_CharTFIDF_0.62",
+      "metric": "R@1",
+      "first_better": 34,
+      "second_better": 5,
+      "p_raw": 2.43e-06,
+      "p_holm_global_42_strict": 0.0001
+    },
+    {
+      "family": "k60c_m6",
+      "pair": "Гибрид / mE5_small_concat@30",
+      "metric": "R@1",
+      "first_better": 15,
+      "second_better": 1,
+      "p_raw": 0.00052,
+      "p_holm_global_42_strict": 0.01924
+    },
+    {
+      "family": "n79_m6",
+      "pair": "Гибрид / BGE_M3_RRF_perside",
+      "metric": "err0",
+      "first_better": 19,
+      "second_better": 2,
+      "p_raw": 0.00022,
+      "p_holm_global_42_strict": 0.00858
+    },
+    {
+      "family": "n79_m6",
+      "pair": "Гибрид / BGE_M3_RRF_perside",
+      "metric": "R@1 мягк.",
+      "first_better": 5,
+      "second_better": 25,
+      "p_raw": 0.00032,
+      "p_holm_global_42_strict": 0.01216
+    }
+  ],
+  "global_holm_42_strict_all": [
+    {
+      "family": "expl",
+      "split": "dev 300",
+      "pair": "BM25 леммы / словоформы",
+      "metric": "Покрытие",
+      "first_better": 27,
+      "second_better": 2,
+      "p_raw": 1.6242e-06,
+      "p_holm_family": null,
+      "p_holm_global_42": 7e-05,
+      "p_holm_global_42_strict": 7e-05
+    },
+    {
+      "family": "dev_m8",
+      "split": "dev 300",
+      "pair": "Гибрид / C0_BM25_surface",
+      "metric": "R@1",
+      "first_better": 42,
+      "second_better": 6,
+      "p_raw": 1e-07,
+      "p_holm_family": 8.1e-07,
+      "p_holm_global_42": 0.0,
+      "p_holm_global_42_strict": 0.0
+    },
+    {
+      "family": "dev_m8",
+      "split": "dev 300",
+      "pair": "Гибрид / D0_CharTFIDF_0.62",
+      "metric": "R@1",
+      "first_better": 34,
+      "second_better": 5,
+      "p_raw": 2.43e-06,
+      "p_holm_family": 1.701e-05,
+      "p_holm_global_42": 0.0001,
+      "p_holm_global_42_strict": 0.0001
+    },
+    {
+      "family": "dev_m8",
+      "split": "dev 300",
+      "pair": "Гибрид / B_raw",
+      "metric": "err0",
+      "first_better": 17,
+      "second_better": 6,
+      "p_raw": 0.03468966,
+      "p_holm_family": 0.13875866,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "dev_m8",
+      "split": "dev 300",
+      "pair": "Гибрид / C_BM25_lemma",
+      "metric": "R@1",
+      "first_better": 29,
+      "second_better": 12,
+      "p_raw": 0.01150779,
+      "p_holm_family": 0.05753895,
+      "p_holm_global_42": 0.37976,
+      "p_holm_global_42_strict": 0.40277
+    },
+    {
+      "family": "dev_m8",
+      "split": "dev 300",
+      "pair": "Гибрид / B_raw",
+      "metric": "R@1",
+      "first_better": 24,
+      "second_better": 47,
+      "p_raw": 0.00855454,
+      "p_holm_family": 0.05132723,
+      "p_holm_global_42": 0.29085,
+      "p_holm_global_42_strict": 0.30796
+    },
+    {
+      "family": "dev_m8",
+      "split": "dev 300",
+      "pair": "Гибрид / B_bi",
+      "metric": "err0",
+      "first_better": 14,
+      "second_better": 6,
+      "p_raw": 0.1153183,
+      "p_holm_family": 0.3459549,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "dev_m8",
+      "split": "dev 300",
+      "pair": "Гибрид / D*_RRF_v1",
+      "metric": "R@1",
+      "first_better": 3,
+      "second_better": 9,
+      "p_raw": 0.14599609,
+      "p_holm_family": 0.3459549,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "dev_m8",
+      "split": "dev 300",
+      "pair": "Гибрид / D*_RRF_v1",
+      "metric": "err0",
+      "first_better": 6,
+      "second_better": 1,
+      "p_raw": 0.125,
+      "p_holm_family": 0.3459549,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "k60c_m6",
+      "split": "K=60 конк.",
+      "pair": "Гибрид / mE5_small_concat@30",
+      "metric": "err0",
+      "first_better": 10,
+      "second_better": 1,
+      "p_raw": 0.01172,
+      "p_holm_family": 0.0586,
+      "p_holm_global_42": 0.37976,
+      "p_holm_global_42_strict": 0.40277
+    },
+    {
+      "family": "k60c_m6",
+      "split": "K=60 конк.",
+      "pair": "Гибрид / mE5_small_concat@30",
+      "metric": "R@1",
+      "first_better": 15,
+      "second_better": 1,
+      "p_raw": 0.00052,
+      "p_holm_family": 0.00312,
+      "p_holm_global_42": 0.01924,
+      "p_holm_global_42_strict": 0.01924
+    },
+    {
+      "family": "k60c_m6",
+      "split": "K=60 конк.",
+      "pair": "Гибрид / BGE_M3_dense_concat@30",
+      "metric": "err0",
+      "first_better": 10,
+      "second_better": 1,
+      "p_raw": 0.01172,
+      "p_holm_family": 0.0586,
+      "p_holm_global_42": 0.37976,
+      "p_holm_global_42_strict": 0.40277
+    },
+    {
+      "family": "k60c_m6",
+      "split": "K=60 конк.",
+      "pair": "Гибрид / BGE_M3_dense_concat@30",
+      "metric": "R@1",
+      "first_better": 11,
+      "second_better": 2,
+      "p_raw": 0.02246,
+      "p_holm_family": 0.06738,
+      "p_holm_global_42": 0.6738,
+      "p_holm_global_42_strict": 0.71872
+    },
+    {
+      "family": "k60c_m6",
+      "split": "K=60 конк.",
+      "pair": "Гибрид / BGE_M3_RRF_concat@30",
+      "metric": "err0",
+      "first_better": 6,
+      "second_better": 1,
+      "p_raw": 0.125,
+      "p_holm_family": 0.13086,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "k60c_m6",
+      "split": "K=60 конк.",
+      "pair": "Гибрид / BGE_M3_RRF_concat@30",
+      "metric": "R@1",
+      "first_better": 9,
+      "second_better": 2,
+      "p_raw": 0.06543,
+      "p_holm_family": 0.13086,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "k60p_m6",
+      "split": "K=60 разд.",
+      "pair": "Гибрид / mE5_small_perside@30",
+      "metric": "err0",
+      "first_better": 2,
+      "second_better": 1,
+      "p_raw": 1.0,
+      "p_holm_family": 1.0,
+      "p_holm_global_42": 1.0,
+      "skipped_ungraded": 17,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "k60p_m6",
+      "split": "K=60 разд.",
+      "pair": "Гибрид / mE5_small_perside@30",
+      "metric": "R@1",
+      "first_better": 6,
+      "second_better": 1,
+      "p_raw": 0.125,
+      "p_holm_family": 0.0381,
+      "p_holm_global_42": 0.22225,
+      "skipped_ungraded": 17,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "k60p_m6",
+      "split": "K=60 разд.",
+      "pair": "Гибрид / BGE_M3_dense_perside@30",
+      "metric": "err0",
+      "first_better": 2,
+      "second_better": 1,
+      "p_raw": 1.0,
+      "p_holm_family": 1.0,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "k60p_m6",
+      "split": "K=60 разд.",
+      "pair": "Гибрид / BGE_M3_dense_perside@30",
+      "metric": "R@1",
+      "first_better": 7,
+      "second_better": 3,
+      "p_raw": 0.34375,
+      "p_holm_family": 1.0,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "k60p_m6",
+      "split": "K=60 разд.",
+      "pair": "Гибрид / BGE_M3_RRF_perside@30",
+      "metric": "err0",
+      "first_better": 3,
+      "second_better": 1,
+      "p_raw": 0.625,
+      "p_holm_family": 1.0,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "k60p_m6",
+      "split": "K=60 разд.",
+      "pair": "Гибрид / BGE_M3_RRF_perside@30",
+      "metric": "R@1",
+      "first_better": 8,
+      "second_better": 1,
+      "p_raw": 0.03906,
+      "p_holm_family": 0.1953,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "n79_m6",
+      "split": "n=79",
+      "pair": "Гибрид / B_raw",
+      "metric": "err0",
+      "first_better": 8,
+      "second_better": 5,
+      "p_raw": 0.58105,
+      "p_holm_family": 1.0,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "n79_m6",
+      "split": "n=79",
+      "pair": "Гибрид / B_bi",
+      "metric": "err0",
+      "first_better": 4,
+      "second_better": 5,
+      "p_raw": 1.0,
+      "p_holm_family": 1.0,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "n79_m6",
+      "split": "n=79",
+      "pair": "Гибрид / D***_preregistered",
+      "metric": "err0",
+      "first_better": 0,
+      "second_better": 0,
+      "p_raw": 1.0,
+      "p_holm_family": 1.0,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "n79_m6",
+      "split": "n=79",
+      "pair": "Гибрид / mE5_small_perside",
+      "metric": "err0",
+      "first_better": 0,
+      "second_better": 2,
+      "p_raw": 0.5,
+      "p_holm_family": 0.3125,
+      "p_holm_global_42": 1.0,
+      "skipped_ungraded": 66,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "n79_m6",
+      "split": "n=79",
+      "pair": "Гибрид / BGE_M3_dense_perside",
+      "metric": "err0",
+      "first_better": 3,
+      "second_better": 3,
+      "p_raw": 1.0,
+      "p_holm_family": 1.0,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "n79_m6",
+      "split": "n=79",
+      "pair": "Гибрид / BGE_M3_RRF_perside",
+      "metric": "err0",
+      "first_better": 19,
+      "second_better": 2,
+      "p_raw": 0.00022,
+      "p_holm_family": 0.00132,
+      "p_holm_global_42": 0.00858,
+      "p_holm_global_42_strict": 0.00858
+    },
+    {
+      "family": "n79_m6",
+      "split": "n=79",
+      "pair": "Гибрид / B_raw",
+      "metric": "R@1",
+      "first_better": 1,
+      "second_better": 4,
+      "p_raw": 0.375,
+      "p_holm_family": 1.0,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "n79_m6",
+      "split": "n=79",
+      "pair": "Гибрид / B_bi",
+      "metric": "R@1",
+      "first_better": 1,
+      "second_better": 4,
+      "p_raw": 0.375,
+      "p_holm_family": 1.0,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "n79_m6",
+      "split": "n=79",
+      "pair": "Гибрид / D***_preregistered",
+      "metric": "R@1",
+      "first_better": 0,
+      "second_better": 0,
+      "p_raw": 1.0,
+      "p_holm_family": 1.0,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "n79_m6",
+      "split": "n=79",
+      "pair": "Гибрид / mE5_small_perside",
+      "metric": "R@1",
+      "first_better": 0,
+      "second_better": 2,
+      "p_raw": 0.5,
+      "p_holm_family": 1.0,
+      "p_holm_global_42": 1.0,
+      "skipped_ungraded": 66,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "n79_m6",
+      "split": "n=79",
+      "pair": "Гибрид / BGE_M3_dense_perside",
+      "metric": "R@1",
+      "first_better": 2,
+      "second_better": 3,
+      "p_raw": 1.0,
+      "p_holm_family": 1.0,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "n79_m6",
+      "split": "n=79",
+      "pair": "Гибрид / BGE_M3_RRF_perside",
+      "metric": "R@1",
+      "first_better": 5,
+      "second_better": 1,
+      "p_raw": 0.21875,
+      "p_holm_family": 1.0,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "n79_m6",
+      "split": "n=79",
+      "pair": "Гибрид / B_raw",
+      "metric": "R@1 мягк.",
+      "first_better": 8,
+      "second_better": 11,
+      "p_raw": 0.64761,
+      "p_holm_family": 1.0,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "n79_m6",
+      "split": "n=79",
+      "pair": "Гибрид / B_bi",
+      "metric": "R@1 мягк.",
+      "first_better": 11,
+      "second_better": 9,
+      "p_raw": 0.8238,
+      "p_holm_family": 1.0,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "n79_m6",
+      "split": "n=79",
+      "pair": "Гибрид / D***_preregistered",
+      "metric": "R@1 мягк.",
+      "first_better": 1,
+      "second_better": 0,
+      "p_raw": 1.0,
+      "p_holm_family": 1.0,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "n79_m6",
+      "split": "n=79",
+      "pair": "Гибрид / mE5_small_perside",
+      "metric": "R@1 мягк.",
+      "first_better": 0,
+      "second_better": 4,
+      "p_raw": 0.125,
+      "p_holm_family": 0.00455,
+      "p_holm_global_42": 0.03276,
+      "skipped_ungraded": 66,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "n79_m6",
+      "split": "n=79",
+      "pair": "Гибрид / BGE_M3_dense_perside",
+      "metric": "R@1 мягк.",
+      "first_better": 15,
+      "second_better": 11,
+      "p_raw": 0.5572,
+      "p_holm_family": 1.0,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "n79_m6",
+      "split": "n=79",
+      "pair": "Гибрид / BGE_M3_RRF_perside",
+      "metric": "R@1 мягк.",
+      "first_better": 5,
+      "second_better": 25,
+      "p_raw": 0.00032,
+      "p_holm_family": 0.00192,
+      "p_holm_global_42": 0.01216,
+      "p_holm_global_42_strict": 0.01216
+    },
+    {
+      "family": "n79_t35",
+      "split": "n=79 @35",
+      "pair": "Гибрид / BGE-M3 RRF@35",
+      "metric": "err0",
+      "first_better": 5,
+      "second_better": 4,
+      "p_raw": 1.0,
+      "p_holm_family": null,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "n79_t35",
+      "split": "n=79 @35",
+      "pair": "Гибрид / BGE-M3 RRF@35",
+      "metric": "R@1",
+      "first_better": 5,
+      "second_better": 1,
+      "p_raw": 0.21875,
+      "p_holm_family": null,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    },
+    {
+      "family": "n79_t35",
+      "split": "n=79 @35",
+      "pair": "Гибрид / BGE-M3 RRF@35",
+      "metric": "R@1 мягк.",
+      "first_better": 12,
+      "second_better": 11,
+      "p_raw": 1.0,
+      "p_holm_family": null,
+      "p_holm_global_42": 1.0,
+      "p_holm_global_42_strict": 1.0
+    }
+  ]
+}

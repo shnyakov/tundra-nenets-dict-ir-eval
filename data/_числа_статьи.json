@@ -1,0 +1,1104 @@
+{
+  "generated_at": "2026-12-22",
+  "sources": {},
+  "baseline_frozen_2026_07_20": {
+    "window": "2026-06-15..2026-07-20",
+    "note": "Зафиксированные значения исходного июльского среза (itheritage2026_article.md, таблица 1–2 и разд. 4.2, 4.5, 4.6).",
+    "words_nn": 32070,
+    "words_ru": 15844,
+    "audio_nn_entries": 533,
+    "audio_nn_pct": 1.7,
+    "audio_ru_entries": 6,
+    "audio_ru_pct": 0.04,
+    "examples_nn_entries": 11526,
+    "examples_nn_pct": 35.9,
+    "examples_ru_entries": 3833,
+    "examples_ru_pct": 24.2,
+    "translations_total": 32648,
+    "raw_searches": 7491,
+    "raw_zero": 1811,
+    "raw_zero_pct": 24.2,
+    "audio_plays": 309,
+    "audio_to_searches_pct": 4.1,
+    "pageviews": 651362,
+    "pageviews_with_session_pct": 0.8,
+    "consent_all_pct": 67.9,
+    "dashboard_daily_avg_depth": 33.1,
+    "community_submissions_total": 8,
+    "community_submissions_reviewed": 0,
+    "doubt_cases": {
+      "total": 118,
+      "open": 11,
+      "resolved": 107,
+      "median_hours": 63.3
+    },
+    "table2_intents_total": 34,
+    "table2_classes": {
+      "A_morph_orth": {
+        "count": 19,
+        "pct": 55.9
+      },
+      "V_multiword": {
+        "count": 11,
+        "pct": 32.4
+      },
+      "G_index": {
+        "count": 2,
+        "pct": 5.9
+      },
+      "B_lexical_gap": {
+        "count": 2,
+        "pct": 5.9
+      }
+    },
+    "table2_non_gap_pct": 94.1,
+    "weekly_nn_dashboard_early": [
+      {
+        "label": "15–21.06",
+        "nn": 102,
+        "total": 182,
+        "pct": 56.04
+      },
+      {
+        "label": "22–28.06",
+        "nn": 20,
+        "total": 43,
+        "pct": 46.51
+      },
+      {
+        "label": "29.06–05.07",
+        "nn": 52,
+        "total": 111,
+        "pct": 46.85
+      },
+      {
+        "label": "06–12.07",
+        "nn": 32,
+        "total": 276,
+        "pct": 11.59
+      }
+    ]
+  },
+  "coverage_latest_2026_12_22": {
+    "words_nn_total": 32066,
+    "words_ru_total": 15844,
+    "audio_nn_coverage_pct": 1.7,
+    "examples_nn_coverage_pct": 35.9,
+    "translations_total": 32651,
+    "audio_recordings_total": 689
+  },
+  "coverage_milestones": [
+    {
+      "date": "2026-06-15",
+      "words_nn_total": 32013,
+      "words_ru_total": 15791,
+      "audio_nn_coverage_pct": 0.8,
+      "audio_ru_coverage_pct": 0.0,
+      "examples_nn_coverage_pct": 36.0
+    },
+    {
+      "date": "2026-06-22",
+      "words_nn_total": 32070,
+      "words_ru_total": 15843,
+      "audio_nn_coverage_pct": 0.8,
+      "audio_ru_coverage_pct": 0.0,
+      "examples_nn_coverage_pct": 35.9
+    },
+    {
+      "date": "2026-06-23",
+      "words_nn_total": 32070,
+      "words_ru_total": 15843,
+      "audio_nn_coverage_pct": 1.3,
+      "audio_ru_coverage_pct": 0.0,
+      "examples_nn_coverage_pct": 35.9
+    },
+    {
+      "date": "2026-06-26",
+      "words_nn_total": 32070,
+      "words_ru_total": 15843,
+      "audio_nn_coverage_pct": 1.7,
+      "audio_ru_coverage_pct": 0.0,
+      "examples_nn_coverage_pct": 35.9
+    },
+    {
+      "date": "2026-07-18",
+      "words_nn_total": 32070,
+      "words_ru_total": 15844,
+      "audio_nn_coverage_pct": 1.7,
+      "audio_ru_coverage_pct": 0.0,
+      "examples_nn_coverage_pct": 35.9
+    },
+    {
+      "date": "2026-07-21",
+      "words_nn_total": 32069,
+      "words_ru_total": 15844,
+      "audio_nn_coverage_pct": 1.7,
+      "audio_ru_coverage_pct": 0.0,
+      "examples_nn_coverage_pct": 35.9
+    },
+    {
+      "date": "2026-08-04",
+      "words_nn_total": 32066,
+      "words_ru_total": 15844,
+      "audio_nn_coverage_pct": 1.7,
+      "audio_ru_coverage_pct": 0.0,
+      "examples_nn_coverage_pct": 35.9
+    }
+  ],
+  "usage_summary_api": {
+    "count": 190,
+    "first": "2026-06-15",
+    "last": "2026-12-21",
+    "granularity": "daily",
+    "stats": {
+      "mean_daily_searches": 107.87,
+      "max_daily_searches": 662,
+      "mean_daily_sessions": 7.77,
+      "mean_zero_result_searches": 17.46,
+      "mean_session_depth": 13.0,
+      "total_audio_plays": 2065
+    }
+  },
+  "revitalization_api": {
+    "count": 27,
+    "first": "2026-06-08",
+    "last": "2026-12-07",
+    "granularity": "weekly",
+    "stats": {
+      "mean_nn_ratio": 50.03,
+      "max_nn_ratio": 91.23,
+      "min_nn_ratio": 0.0,
+      "total_audio_plays": 1981,
+      "total_new_users": 1
+    }
+  },
+  "periods_daily_snapshots": {
+    "all_190d": {
+      "start": "2026-06-15",
+      "end": "2026-12-21",
+      "days": 190,
+      "searches": 20495,
+      "zero": 3318,
+      "zero_pct": 16.19,
+      "audio_plays": 2065,
+      "audio_to_searches_pct": 10.1,
+      "daily_summed_sessions": 1477,
+      "searches_nn": 1445,
+      "searches_ru": 1204,
+      "nn_share_pct": 54.55
+    },
+    "baseline_0615_0720": {
+      "start": "2026-06-15",
+      "end": "2026-07-20",
+      "days": 36,
+      "searches": 7711,
+      "zero": 1855,
+      "zero_pct": 24.06,
+      "audio_plays": 309,
+      "audio_to_searches_pct": 4.0,
+      "daily_summed_sessions": 337,
+      "searches_nn": 225,
+      "searches_ru": 454,
+      "nn_share_pct": 33.14
+    },
+    "gap_0721_0801": {
+      "start": "2026-07-21",
+      "end": "2026-08-01",
+      "days": 12,
+      "searches": 75,
+      "zero": 23,
+      "zero_pct": 30.67,
+      "audio_plays": 15,
+      "audio_to_searches_pct": 20.0,
+      "daily_summed_sessions": 5,
+      "searches_nn": 46,
+      "searches_ru": 5,
+      "nn_share_pct": 90.2
+    },
+    "post_fix_0802_0820": {
+      "start": "2026-08-02",
+      "end": "2026-08-20",
+      "days": 19,
+      "searches": 1216,
+      "zero": 102,
+      "zero_pct": 8.39,
+      "audio_plays": 102,
+      "audio_to_searches_pct": 8.4,
+      "daily_summed_sessions": 109,
+      "searches_nn": 38,
+      "searches_ru": 66,
+      "nn_share_pct": 36.54
+    },
+    "post_aug21_1221": {
+      "start": "2026-08-21",
+      "end": "2026-12-21",
+      "days": 123,
+      "searches": 11493,
+      "zero": 1338,
+      "zero_pct": 11.64,
+      "audio_plays": 1639,
+      "audio_to_searches_pct": 14.3,
+      "daily_summed_sessions": 1026,
+      "searches_nn": 1136,
+      "searches_ru": 679,
+      "nn_share_pct": 62.59
+    }
+  },
+  "monthly": [
+    {
+      "month": "2026-06",
+      "days": 16,
+      "searches": 2715,
+      "zero": 754,
+      "zero_pct": 27.77,
+      "audio_plays": 90,
+      "nn": 129,
+      "ru": 108,
+      "nn_share_pct": 54.43
+    },
+    {
+      "month": "2026-07",
+      "days": 31,
+      "searches": 5050,
+      "zero": 1121,
+      "zero_pct": 22.2,
+      "audio_plays": 234,
+      "nn": 135,
+      "ru": 346,
+      "nn_share_pct": 28.07
+    },
+    {
+      "month": "2026-08",
+      "days": 31,
+      "searches": 1744,
+      "zero": 171,
+      "zero_pct": 9.81,
+      "audio_plays": 123,
+      "nn": 92,
+      "ru": 185,
+      "nn_share_pct": 33.21
+    },
+    {
+      "month": "2026-09",
+      "days": 30,
+      "searches": 2646,
+      "zero": 313,
+      "zero_pct": 11.83,
+      "audio_plays": 158,
+      "nn": 222,
+      "ru": 123,
+      "nn_share_pct": 64.35
+    },
+    {
+      "month": "2026-10",
+      "days": 31,
+      "searches": 2683,
+      "zero": 321,
+      "zero_pct": 11.96,
+      "audio_plays": 184,
+      "nn": 179,
+      "ru": 241,
+      "nn_share_pct": 42.62
+    },
+    {
+      "month": "2026-11",
+      "days": 30,
+      "searches": 3233,
+      "zero": 343,
+      "zero_pct": 10.61,
+      "audio_plays": 1129,
+      "nn": 190,
+      "ru": 140,
+      "nn_share_pct": 57.58
+    },
+    {
+      "month": "2026-12",
+      "days": 21,
+      "searches": 2424,
+      "zero": 295,
+      "zero_pct": 12.17,
+      "audio_plays": 147,
+      "nn": 498,
+      "ru": 61,
+      "nn_share_pct": 89.09
+    }
+  ],
+  "weekly_full_iso": [
+    {
+      "week_start": "2026-06-15",
+      "week_end": "2026-06-21",
+      "searches": 1109,
+      "zero": 298,
+      "zero_pct": 26.87,
+      "audio_plays": 25,
+      "nn": 102,
+      "ru": 80,
+      "lang_total": 182,
+      "nn_share_pct": 56.04
+    },
+    {
+      "week_start": "2026-06-22",
+      "week_end": "2026-06-28",
+      "searches": 1105,
+      "zero": 310,
+      "zero_pct": 28.05,
+      "audio_plays": 56,
+      "nn": 20,
+      "ru": 23,
+      "lang_total": 43,
+      "nn_share_pct": 46.51
+    },
+    {
+      "week_start": "2026-06-29",
+      "week_end": "2026-07-05",
+      "searches": 940,
+      "zero": 313,
+      "zero_pct": 33.3,
+      "audio_plays": 33,
+      "nn": 52,
+      "ru": 59,
+      "lang_total": 111,
+      "nn_share_pct": 46.85
+    },
+    {
+      "week_start": "2026-07-06",
+      "week_end": "2026-07-12",
+      "searches": 1840,
+      "zero": 453,
+      "zero_pct": 24.62,
+      "audio_plays": 141,
+      "nn": 32,
+      "ru": 244,
+      "lang_total": 276,
+      "nn_share_pct": 11.59
+    },
+    {
+      "week_start": "2026-07-13",
+      "week_end": "2026-07-19",
+      "searches": 2497,
+      "zero": 437,
+      "zero_pct": 17.5,
+      "audio_plays": 54,
+      "nn": 19,
+      "ru": 40,
+      "lang_total": 59,
+      "nn_share_pct": 32.2
+    },
+    {
+      "week_start": "2026-07-20",
+      "week_end": "2026-07-26",
+      "searches": 221,
+      "zero": 45,
+      "zero_pct": 20.36,
+      "audio_plays": 11,
+      "nn": 0,
+      "ru": 8,
+      "lang_total": 8,
+      "nn_share_pct": 0.0
+    },
+    {
+      "week_start": "2026-07-27",
+      "week_end": "2026-08-02",
+      "searches": 101,
+      "zero": 24,
+      "zero_pct": 23.76,
+      "audio_plays": 4,
+      "nn": 52,
+      "ru": 5,
+      "lang_total": 57,
+      "nn_share_pct": 91.23
+    },
+    {
+      "week_start": "2026-08-03",
+      "week_end": "2026-08-09",
+      "searches": 508,
+      "zero": 42,
+      "zero_pct": 8.27,
+      "audio_plays": 61,
+      "nn": 14,
+      "ru": 7,
+      "lang_total": 21,
+      "nn_share_pct": 66.67
+    },
+    {
+      "week_start": "2026-08-10",
+      "week_end": "2026-08-16",
+      "searches": 583,
+      "zero": 48,
+      "zero_pct": 8.23,
+      "audio_plays": 31,
+      "nn": 17,
+      "ru": 53,
+      "lang_total": 70,
+      "nn_share_pct": 24.29
+    },
+    {
+      "week_start": "2026-08-17",
+      "week_end": "2026-08-23",
+      "searches": 262,
+      "zero": 26,
+      "zero_pct": 9.92,
+      "audio_plays": 12,
+      "nn": 7,
+      "ru": 72,
+      "lang_total": 79,
+      "nn_share_pct": 8.86
+    },
+    {
+      "week_start": "2026-08-24",
+      "week_end": "2026-08-30",
+      "searches": 322,
+      "zero": 46,
+      "zero_pct": 14.29,
+      "audio_plays": 17,
+      "nn": 41,
+      "ru": 48,
+      "lang_total": 89,
+      "nn_share_pct": 46.07
+    },
+    {
+      "week_start": "2026-08-31",
+      "week_end": "2026-09-06",
+      "searches": 869,
+      "zero": 62,
+      "zero_pct": 7.13,
+      "audio_plays": 21,
+      "nn": 26,
+      "ru": 11,
+      "lang_total": 37,
+      "nn_share_pct": 70.27
+    },
+    {
+      "week_start": "2026-09-07",
+      "week_end": "2026-09-13",
+      "searches": 770,
+      "zero": 111,
+      "zero_pct": 14.42,
+      "audio_plays": 84,
+      "nn": 136,
+      "ru": 77,
+      "lang_total": 213,
+      "nn_share_pct": 63.85
+    },
+    {
+      "week_start": "2026-09-14",
+      "week_end": "2026-09-20",
+      "searches": 477,
+      "zero": 78,
+      "zero_pct": 16.35,
+      "audio_plays": 23,
+      "nn": 16,
+      "ru": 18,
+      "lang_total": 34,
+      "nn_share_pct": 47.06
+    },
+    {
+      "week_start": "2026-09-21",
+      "week_end": "2026-09-27",
+      "searches": 401,
+      "zero": 47,
+      "zero_pct": 11.72,
+      "audio_plays": 21,
+      "nn": 38,
+      "ru": 10,
+      "lang_total": 48,
+      "nn_share_pct": 79.17
+    },
+    {
+      "week_start": "2026-09-28",
+      "week_end": "2026-10-04",
+      "searches": 349,
+      "zero": 56,
+      "zero_pct": 16.05,
+      "audio_plays": 13,
+      "nn": 18,
+      "ru": 12,
+      "lang_total": 30,
+      "nn_share_pct": 60.0
+    },
+    {
+      "week_start": "2026-10-05",
+      "week_end": "2026-10-11",
+      "searches": 374,
+      "zero": 50,
+      "zero_pct": 13.37,
+      "audio_plays": 9,
+      "nn": 28,
+      "ru": 12,
+      "lang_total": 40,
+      "nn_share_pct": 70.0
+    },
+    {
+      "week_start": "2026-10-12",
+      "week_end": "2026-10-18",
+      "searches": 707,
+      "zero": 72,
+      "zero_pct": 10.18,
+      "audio_plays": 42,
+      "nn": 42,
+      "ru": 32,
+      "lang_total": 74,
+      "nn_share_pct": 56.76
+    },
+    {
+      "week_start": "2026-10-19",
+      "week_end": "2026-10-25",
+      "searches": 977,
+      "zero": 117,
+      "zero_pct": 11.98,
+      "audio_plays": 41,
+      "nn": 25,
+      "ru": 166,
+      "lang_total": 191,
+      "nn_share_pct": 13.09
+    },
+    {
+      "week_start": "2026-10-26",
+      "week_end": "2026-11-01",
+      "searches": 486,
+      "zero": 52,
+      "zero_pct": 10.7,
+      "audio_plays": 342,
+      "nn": 80,
+      "ru": 29,
+      "lang_total": 109,
+      "nn_share_pct": 73.39
+    },
+    {
+      "week_start": "2026-11-02",
+      "week_end": "2026-11-08",
+      "searches": 668,
+      "zero": 51,
+      "zero_pct": 7.63,
+      "audio_plays": 216,
+      "nn": 57,
+      "ru": 34,
+      "lang_total": 91,
+      "nn_share_pct": 62.64
+    },
+    {
+      "week_start": "2026-11-09",
+      "week_end": "2026-11-15",
+      "searches": 1154,
+      "zero": 109,
+      "zero_pct": 9.45,
+      "audio_plays": 289,
+      "nn": 74,
+      "ru": 60,
+      "lang_total": 134,
+      "nn_share_pct": 55.22
+    },
+    {
+      "week_start": "2026-11-16",
+      "week_end": "2026-11-22",
+      "searches": 310,
+      "zero": 27,
+      "zero_pct": 8.71,
+      "audio_plays": 279,
+      "nn": 35,
+      "ru": 8,
+      "lang_total": 43,
+      "nn_share_pct": 81.4
+    },
+    {
+      "week_start": "2026-11-23",
+      "week_end": "2026-11-29",
+      "searches": 970,
+      "zero": 138,
+      "zero_pct": 14.23,
+      "audio_plays": 86,
+      "nn": 13,
+      "ru": 33,
+      "lang_total": 46,
+      "nn_share_pct": 28.26
+    },
+    {
+      "week_start": "2026-11-30",
+      "week_end": "2026-12-06",
+      "searches": 736,
+      "zero": 130,
+      "zero_pct": 17.66,
+      "audio_plays": 36,
+      "nn": 37,
+      "ru": 15,
+      "lang_total": 52,
+      "nn_share_pct": 71.15
+    },
+    {
+      "week_start": "2026-12-07",
+      "week_end": "2026-12-13",
+      "searches": 831,
+      "zero": 92,
+      "zero_pct": 11.07,
+      "audio_plays": 34,
+      "nn": 165,
+      "ru": 22,
+      "lang_total": 187,
+      "nn_share_pct": 88.24
+    },
+    {
+      "week_start": "2026-12-14",
+      "week_end": "2026-12-20",
+      "searches": 866,
+      "zero": 78,
+      "zero_pct": 9.01,
+      "audio_plays": 84,
+      "nn": 295,
+      "ru": 26,
+      "lang_total": 321,
+      "nn_share_pct": 91.9
+    }
+  ],
+  "weekly_first4_from_csv": [
+    {
+      "week_start": "2026-06-15",
+      "week_end": "2026-06-21",
+      "searches": 1109,
+      "zero": 298,
+      "zero_pct": 26.87,
+      "audio_plays": 25,
+      "nn": 102,
+      "ru": 80,
+      "lang_total": 182,
+      "nn_share_pct": 56.04
+    },
+    {
+      "week_start": "2026-06-22",
+      "week_end": "2026-06-28",
+      "searches": 1105,
+      "zero": 310,
+      "zero_pct": 28.05,
+      "audio_plays": 56,
+      "nn": 20,
+      "ru": 23,
+      "lang_total": 43,
+      "nn_share_pct": 46.51
+    },
+    {
+      "week_start": "2026-06-29",
+      "week_end": "2026-07-05",
+      "searches": 940,
+      "zero": 313,
+      "zero_pct": 33.3,
+      "audio_plays": 33,
+      "nn": 52,
+      "ru": 59,
+      "lang_total": 111,
+      "nn_share_pct": 46.85
+    },
+    {
+      "week_start": "2026-07-06",
+      "week_end": "2026-07-12",
+      "searches": 1840,
+      "zero": 453,
+      "zero_pct": 24.62,
+      "audio_plays": 141,
+      "nn": 32,
+      "ru": 244,
+      "lang_total": 276,
+      "nn_share_pct": 11.59
+    }
+  ],
+  "weekly_nn_min_max_n10": {
+    "count_weeks": 26,
+    "min_pct": 8.86,
+    "max_pct": 91.9
+  },
+  "top_audio_days": [
+    {
+      "date": "2026-11-01",
+      "audio_plays": 252,
+      "searches": 60,
+      "sessions": 8
+    },
+    {
+      "date": "2026-11-16",
+      "audio_plays": 206,
+      "searches": 65,
+      "sessions": 8
+    },
+    {
+      "date": "2026-11-09",
+      "audio_plays": 139,
+      "searches": 98,
+      "sessions": 12
+    },
+    {
+      "date": "2026-11-07",
+      "audio_plays": 117,
+      "searches": 177,
+      "sessions": 13
+    },
+    {
+      "date": "2026-07-09",
+      "audio_plays": 115,
+      "searches": 577,
+      "sessions": 10
+    }
+  ],
+  "nov_audio_concentration": {
+    "nov_total": 1129,
+    "nov_top3_days": 597,
+    "nov_top3_pct": 52.9
+  },
+  "session_depths": {
+    "summer_json_n306": {
+      "n": 306,
+      "sum": 5234,
+      "mean": 17.1,
+      "median": 1.0,
+      "eq1_count": 155,
+      "eq1_pct": 50.7,
+      "p90": 30,
+      "p95": 58,
+      "max": 1059,
+      "top10": [
+        1059,
+        376,
+        339,
+        229,
+        172,
+        135,
+        131,
+        131,
+        123,
+        100
+      ]
+    },
+    "post_0802_consent_all_events": {
+      "n": 995,
+      "sum": 10210,
+      "mean": 10.26,
+      "median": 3.0,
+      "eq1_count": 274,
+      "eq1_pct": 27.5,
+      "p90": 17,
+      "p95": 27,
+      "max": 655,
+      "top10": [
+        655,
+        498,
+        446,
+        438,
+        342,
+        303,
+        222,
+        217,
+        173,
+        140
+      ]
+    },
+    "all_sessions_csv_searches_gt0": {
+      "n": 1178,
+      "sum": 14278,
+      "mean": 12.12,
+      "median": 3.0,
+      "eq1_count": 347,
+      "eq1_pct": 29.5,
+      "p90": 19,
+      "p95": 35,
+      "max": 1059,
+      "top10": [
+        1059,
+        655,
+        498,
+        446,
+        438,
+        376,
+        342,
+        303,
+        229,
+        222
+      ]
+    },
+    "sessions_csv_total_rows": 2254
+  },
+  "search_events_since_0802": {
+    "total": 12689,
+    "consent": {
+      "all": 10210,
+      "required": 2479
+    },
+    "consent_all_pct": 80.5,
+    "language": {
+      "all": 10811,
+      "nn": 1174,
+      "ru": 704
+    },
+    "zero_total": 1437,
+    "zero_total_pct": 11.32,
+    "since_0821_total": 11473,
+    "since_0821_zero": 1335,
+    "since_0821_zero_pct": 11.64,
+    "since_0821_nn_total": 1136,
+    "since_0821_nn_zero": 151,
+    "since_0821_nn_zero_pct": 13.29
+  },
+  "zero_terms_365d": {
+    "rows": 80,
+    "sum_freq": 256,
+    "by_category_rows": {
+      "Фраза или предложение": 14,
+      "Словоформа — статья есть": 15,
+      "Ненецкое написание": 6,
+      "Сочетание из двух слов": 15,
+      "Нет в словаре": 14,
+      "Не опознано": 15,
+      "В словаре — поиск не нашёл": 1
+    },
+    "by_category_freq": {
+      "Фраза или предложение": 52,
+      "Словоформа — статья есть": 52,
+      "Ненецкое написание": 31,
+      "Сочетание из двух слов": 52,
+      "Нет в словаре": 34,
+      "Не опознано": 33,
+      "В словаре — поиск не нашёл": 2
+    },
+    "by_language_rows": {
+      "all": 60,
+      "ru": 6,
+      "nn": 14
+    },
+    "ru_greeting_with_nn_filter": 13,
+    "ng_probe_rows": [
+      {
+        "term": "ӈӈ",
+        "lang": "all",
+        "count": 11
+      },
+      {
+        "term": "ӈʼ",
+        "lang": "ru",
+        "count": 9
+      },
+      {
+        "term": "ӈф",
+        "lang": "nn",
+        "count": 5
+      },
+      {
+        "term": "ӈанʼ торова",
+        "lang": "all",
+        "count": 2
+      },
+      {
+        "term": "ханʼ торова",
+        "lang": "all",
+        "count": 2
+      },
+      {
+        "term": "ӈамге таня",
+        "lang": "all",
+        "count": 2
+      }
+    ]
+  },
+  "research_gaps_all": {
+    "rows": 1000,
+    "sum_count": 1122,
+    "by_kind": {
+      "missing": 903,
+      "symbol_only": 7,
+      "near_miss": 90
+    },
+    "by_language": {
+      "ru": 103,
+      "all": 816,
+      "nn": 81
+    }
+  },
+  "editorial_2026_12_22": {
+    "doubt_cases": {
+      "total": 151,
+      "open": 43,
+      "resolved": 108,
+      "by_kind": {
+        "native_validation": 32,
+        "other": 21,
+        "superuser_validation": 96,
+        "equiv_remove": 1,
+        "equiv_add": 1
+      },
+      "messages_total": 138,
+      "attachments_total": 7,
+      "avg_messages_per_case": 0.9,
+      "median_resolution_hours": 63.4
+    },
+    "batches": {
+      "total": 20,
+      "rows": [
+        {
+          "id": 3,
+          "title": "Автопакет 2026-04-27 #3/20",
+          "target_count": 790,
+          "completed": 788,
+          "pct": 99.7,
+          "status": "active",
+          "assigned_editor": "editor_01"
+        },
+        {
+          "id": 5,
+          "title": "Автопакет 2026-04-27 #5/20",
+          "target_count": 790,
+          "completed": 42,
+          "pct": 5.3,
+          "status": "active",
+          "assigned_editor": "editor_02"
+        },
+        {
+          "id": 4,
+          "title": "Автопакет 2026-04-27 #4/20",
+          "target_count": 790,
+          "completed": 15,
+          "pct": 1.9,
+          "status": "active",
+          "assigned_editor": "editor_03"
+        },
+        {
+          "id": 6,
+          "title": "Автопакет 2026-04-27 #6/20",
+          "target_count": 790,
+          "completed": 10,
+          "pct": 1.3,
+          "status": "active",
+          "assigned_editor": "editor_04"
+        },
+        {
+          "id": 2,
+          "title": "Автопакет 2026-04-27 #2/20",
+          "target_count": 790,
+          "completed": 5,
+          "pct": 0.6,
+          "status": "active",
+          "assigned_editor": "editor_05"
+        },
+        {
+          "id": 1,
+          "title": "Автопакет 2026-04-27 #1/20",
+          "target_count": 790,
+          "completed": 0,
+          "pct": 0.0,
+          "status": "active",
+          "assigned_editor": "editor_06"
+        },
+        {
+          "id": 7,
+          "title": "Автопакет 2026-04-27 #7/20",
+          "target_count": 790,
+          "completed": 0,
+          "pct": 0.0,
+          "status": "active",
+          "assigned_editor": null
+        },
+        {
+          "id": 8,
+          "title": "Автопакет 2026-04-27 #8/20",
+          "target_count": 790,
+          "completed": 0,
+          "pct": 0.0,
+          "status": "active",
+          "assigned_editor": null
+        },
+        {
+          "id": 9,
+          "title": "Автопакет 2026-04-27 #9/20",
+          "target_count": 790,
+          "completed": 0,
+          "pct": 0.0,
+          "status": "active",
+          "assigned_editor": null
+        },
+        {
+          "id": 10,
+          "title": "Автопакет 2026-04-27 #10/20",
+          "target_count": 790,
+          "completed": 0,
+          "pct": 0.0,
+          "status": "active",
+          "assigned_editor": null
+        }
+      ],
+      "completions_total": 860,
+      "outcome_counts": {
+        "checked_without_changes": 449,
+        "corrected": 411
+      }
+    },
+    "corrected_audit": {
+      "corrected_total": 411,
+      "real_change": 51,
+      "unverifiable_no_baseline": 353,
+      "noop": 2,
+      "no_row_found": 5,
+      "verifiable_real_change_pct": 12.4
+    }
+  },
+  "editorial_delta_jul_to_dec": {
+    "doubt_total_delta": 33,
+    "doubt_open_delta": 32,
+    "doubt_resolved_delta": 1,
+    "doubt_open_share_jul_pct": 9.3,
+    "doubt_open_share_dec_pct": 28.5
+  },
+  "zero_counter_audit": {
+    "submissions_reviewed_today": {
+      "total_rows": 191,
+      "nonzero_rows": 0,
+      "sum": 0
+    },
+    "submissions_approved_today": {
+      "total_rows": 191,
+      "nonzero_rows": 0,
+      "sum": 0
+    },
+    "zero_result_closures_today": {
+      "total_rows": 191,
+      "nonzero_rows": 0,
+      "sum": 0
+    },
+    "words_nn_added_today": {
+      "total_rows": 191,
+      "nonzero_rows": 0,
+      "sum": 0
+    },
+    "words_ru_added_today": {
+      "total_rows": 191,
+      "nonzero_rows": 0,
+      "sum": 0
+    },
+    "words_added_nn_today": {
+      "total_rows": 191,
+      "nonzero_rows": 0,
+      "sum": 0
+    }
+  },
+  "corrected_audit_pcts": {
+    "real_change_pct": 12.4,
+    "unverifiable_pct": 85.9,
+    "noop_pct": 0.5,
+    "no_row_found_pct": 1.2
+  },
+  "dump_verified_2026_12_22": {
+    "source": "dict-nen-ru_db_db_20261222_021501.sql.gz",
+    "words_nn_total": 32066,
+    "words_ru_total": 15844,
+    "translations_total": 32651,
+    "examples_nn_entries": 11525,
+    "examples_nn_pct": 35.94,
+    "examples_ru_entries": 3833,
+    "examples_ru_pct": 24.19,
+    "word_examples_rows": 26414,
+    "word_audio_rows": 689,
+    "word_audio_rows_nn": 683,
+    "word_audio_rows_ru": 6,
+    "audio_nn_entries": 533,
+    "audio_nn_pct": 1.66,
+    "audio_ru_entries": 6,
+    "audio_ru_pct": 0.04,
+    "img_nn_entries": 261,
+    "img_nn_pct": 0.81,
+    "img_ru_entries": 162,
+    "img_ru_pct": 1.02
+  }
+}
