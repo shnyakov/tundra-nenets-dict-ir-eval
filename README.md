@@ -1,9 +1,13 @@
 # Tundra Nenets Online Dictionary — Retrieval & Failure Diagnostics Evaluation Bundle
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25839590.svg)](https://doi.org/10.5281/zenodo.25839590)
+
 Minimal PII-free, aggregate evaluation dataset and statistical analysis code accompanying the research study:
 **"Failure Diagnostics and Hybrid Bilingual Retrieval with Controlled Abstention in a Low-Resource Online Dictionary"**
 *(P. Y. Shnyakov, E. S. Kokanova, A. S. Epimakhova; Northern (Arctic) Federal University).*
 
+- **Archived version (`v1.0.0`):** https://doi.org/10.5281/zenodo.25839590
+- **Concept DOI (all versions):** https://doi.org/10.5281/zenodo.25838001
 - **GitHub repository:** https://github.com/shnyakov/tundra-nenets-dict-ir-eval
 
 ## Contents
